@@ -13,7 +13,6 @@
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
-  <!-- Stylesheets -->
   <style>
 /* --- DESIGN SYSTEM & CSS VARIABLES --- */
 :root {
@@ -1097,7 +1096,7 @@ footer {
   }
 }
 
-</style>
+  </style>
 </head>
 <body>
   
@@ -2040,7 +2039,7 @@ const maqolahData = [
 const safeStorage = {
   getItem(key) {
     try {
-      return safeStorage.getItem(key);
+      return localStorage.getItem(key);
     } catch (e) {
       console.warn("Storage read blocked or unavailable:", e);
       return null;
@@ -2048,7 +2047,7 @@ const safeStorage = {
   },
   setItem(key, value) {
     try {
-      safeStorage.setItem(key, value);
+      localStorage.setItem(key, value);
     } catch (e) {
       console.warn("Storage write blocked or unavailable:", e);
     }
@@ -2671,6 +2670,6 @@ function getFilteredQuotesList() {
 // Run on page load
 window.addEventListener('DOMContentLoaded', initApp);
 
-</script>
+  </script>
 </body>
 </html>

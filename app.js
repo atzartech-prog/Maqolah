@@ -3,7 +3,7 @@
 const safeStorage = {
   getItem(key) {
     try {
-      return safeStorage.getItem(key);
+      return localStorage.getItem(key);
     } catch (e) {
       console.warn("Storage read blocked or unavailable:", e);
       return null;
@@ -11,7 +11,7 @@ const safeStorage = {
   },
   setItem(key, value) {
     try {
-      safeStorage.setItem(key, value);
+      localStorage.setItem(key, value);
     } catch (e) {
       console.warn("Storage write blocked or unavailable:", e);
     }
