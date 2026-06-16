@@ -1,6 +1,25 @@
 // --- APP INITIAL STATE & LOCAL STORAGE ---
-let customMaqolah = JSON.parse(localStorage.getItem('customMaqolah')) || [];
-let favorites = JSON.parse(localStorage.getItem('favorites')) || [];
+// --- SAFE STORAGE HELPER FOR LOCAL / FILE:// ACCESS ---
+const safeStorage = {
+  getItem(key) {
+    try {
+      return safeStorage.getItem(key);
+    } catch (e) {
+      console.warn("Storage read blocked or unavailable:", e);
+      return null;
+    }
+  },
+  setItem(key, value) {
+    try {
+      safeStorage.setItem(key, value);
+    } catch (e) {
+      console.warn("Storage write blocked or unavailable:", e);
+    }
+  }
+};
+
+let customMaqolah = JSON.parse(safeStorage.getItem('customMaqolah')) || [];
+let favorites = JSON.parse(safeStorage.getItem('favorites')) || [];
 
 // Active filter states
 let searchQuery = "";
@@ -63,7 +82,7 @@ let activeModalQuote = null;
 // --- INITIALIZE & THEME CONFIG ---
 function initApp() {
   // Theme check
-  const savedTheme = localStorage.getItem('theme') || 'light';
+  const savedTheme = safeStorage.getItem('theme') || 'light';
   document.documentElement.setAttribute('data-theme', savedTheme);
   themeToggleIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
   
@@ -287,18 +306,18 @@ function toggleFavorite(id) {
     favorites.push(idStr);
     showToast("Ditambahkan ke Favorit ❤️");
   }
-  localStorage.setItem('favorites', JSON.stringify(favorites));
+  safeStorage.setItem('favorites', JSON.stringify(favorites));
   renderApp();
 }
 
 function deleteCustomQuote(id) {
   if (confirm("Apakah kamu yakin ingin menghapus hikmah kustom ini?")) {
     customMaqolah = customMaqolah.filter(quote => quote.id !== id);
-    localStorage.setItem('customMaqolah', JSON.stringify(customMaqolah));
+    safeStorage.setItem('customMaqolah', JSON.stringify(customMaqolah));
     
     // Also remove from favorites if it was there
     favorites = favorites.filter(favId => favId !== id.toString());
-    localStorage.setItem('favorites', JSON.stringify(favorites));
+    safeStorage.setItem('favorites', JSON.stringify(favorites));
     
     showToast("Hikmah berhasil dihapus 🗑️");
     renderApp();
@@ -367,7 +386,7 @@ function setupEventListeners() {
     const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
     
     document.documentElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
+    safeStorage.setItem('theme', newTheme);
     themeToggleIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
     showToast(`Mode ${newTheme === 'dark' ? 'Malam 🌙' : 'Siang ☀️'} diaktifkan`);
   });
@@ -463,7 +482,7 @@ function setupEventListeners() {
     
     // Save to list
     customMaqolah.unshift(newQuote);
-    localStorage.setItem('customMaqolah', JSON.stringify(customMaqolah));
+    safeStorage.setItem('customMaqolah', JSON.stringify(customMaqolah));
     
     // Feedback
     showToast("Hikmah kreasimu berhasil ditambahkan! 🌟");
