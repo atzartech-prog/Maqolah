@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maqolah Hikmah - 100+ Oase Ruhani Kreatif</title>
+  
+  <!-- Google Fonts for Playful Latin and Readable Arabic Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Sparkles/Floating Elements Background -->
+  <div class="bubble-bg" id="bubbleBg"></div>
+
+  <!-- App Header -->
+  <header>
+    <div class="container header-container">
+      <div class="logo-area">
+        <div class="logo-icon">✨🕌✨</div>
+        <div class="logo-text">
+          <h1>Maqolah Hikmah</h1>
+          <p>Oase Ruhani Santai Tapi Bikin Adem 🌸</p>
+        </div>
+      </div>
+      
+      <!-- Theme Toggle & Stats -->
+      <div class="header-actions">
+        <button id="themeToggle" class="btn btn-icon btn-theme" title="Ubah Mode Layar">
+          <span id="themeToggleIcon">🌙</span>
+        </button>
+        <div class="stat-badge">
+          <span class="stat-label">Total Hikmah:</span>
+          <span class="stat-value" id="totalCount">100</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="container">
+    
+    <!-- Welcome banner / Hero -->
+    <section class="welcome-banner">
+      <div class="banner-body">
+        <h2>Assalamu'alaikum, Sobat Hijrah! 👋</h2>
+        <p>Siap disiram kesegaran ruhani hari ini? Yuk temukan nasihat-nasihat penuh cinta dan kedalaman makna dari <strong>Sayyidina Ali bin Abi Thalib RA</strong> dan <strong>Syaikh Ibnu Atha'illah (Al-Hikam)</strong>. Dibaca santai, diresapi di hati, diamalkan pelan-pelan.</p>
+        <div class="banner-actions">
+          <button id="btnKocok" class="btn btn-primary btn-shake">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> Kocok Amplop Hikmah
+          </button>
+          <a href="#tambahFormSection" class="btn btn-secondary">
+            <i class="fa-solid fa-pen-nib"></i> Tulis Hikmah Baru
+          </a>
+        </div>
+      </div>
+      <div class="banner-illustration">
+        <!-- Playful Islamic geometric SVG -->
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffe699"/>
+              <stop offset="100%" stop-color="#d88f28"/>
+            </linearGradient>
+            <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7bf0d1"/>
+              <stop offset="100%" stop-color="#1b5a4b"/>
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="50" r="45" fill="url(#tealGrad)" opacity="0.15"/>
+          <path d="M 50,10 L 62,35 L 88,38 L 68,57 L 73,83 L 50,70 L 27,83 L 32,57 L 12,38 L 38,35 Z" fill="url(#goldGrad)" />
+          <circle cx="50" cy="50" r="15" fill="#ffffff" opacity="0.2"/>
+          <path d="M50 35 L50 65 M35 50 L65 50" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-card">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Cari hikmah, kata terjemahan, atau pemaqolah...">
+        <button id="btnClearSearch" class="btn-clear" style="display:none;"><i class="fa-solid fa-circle-xmark"></i></button>
+      </div>
+
+      <div class="filter-group">
+        <label><i class="fa-solid fa-user-tie"></i> Tokoh:</label>
+        <div class="filter-options" id="authorFilters">
+          <button class="filter-btn active" data-author="all">Semua Tokoh</button>
+          <button class="filter-btn" data-author="Sayyidina Ali bin Abi Thalib">Sayyidina Ali</button>
+          <button class="filter-btn" data-author="Syaikh Ibnu Atha'illah (Al-Hikam)">Al-Hikam</button>
+          <button class="filter-btn" data-author="custom">Karyamu Sendiri ✨</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label><i class="fa-solid fa-tags"></i> Kategori:</label>
+        <div class="filter-options category-scroll" id="categoryFilters">
+          <button class="filter-btn active" data-category="all">Semua Kategori</button>
+          <button class="filter-btn" data-category="Ilmu">🧠 Ilmu</button>
+          <button class="filter-btn" data-category="Akhlak">🌸 Akhlak</button>
+          <button class="filter-btn" data-category="Sabar">⏳ Sabar & Syukur</button>
+          <button class="filter-btn" data-category="Tawakkal">🤲 Tawakkal</button>
+          <button class="filter-btn" data-category="Kehidupan">🧭 Kehidupan</button>
+          <button class="filter-btn" data-category="Ikhlas">💎 Ikhlas</button>
+          <button class="filter-btn" data-category="Sosial">👥 Sosial</button>
+        </div>
+      </div>
+
+      <div class="filter-tabs">
+        <button id="tabAll" class="tab-btn active"><i class="fa-solid fa-book-open"></i> Semua Maqolah</button>
+        <button id="tabFavorites" class="tab-btn"><i class="fa-solid fa-heart"></i> Hikmah Favoritku (<span id="favCount">0</span>)</button>
+      </div>
+    </section>
+
+    <!-- Maqolah Cards Grid -->
+    <section class="cards-grid-container">
+      <div class="grid-header">
+        <h3 id="gridTitle">Menampilkan Semua Maqolah</h3>
+        <p id="gridSubtitle">Menampilkan 100 dari 100 hikmah</p>
+      </div>
+      <div class="maqolah-grid" id="maqolahGrid">
+        <!-- Dynamically populated by JS -->
+      </div>
+      <div class="no-results" id="noResults" style="display: none;">
+        <div class="no-results-icon">🤷‍♂️🌻</div>
+        <h4>Waduh, Nggak Ketemu...</h4>
+        <p>Kata kunci atau filter yang kamu cari tidak membuahkan hasil. Coba cari kata kunci lain!</p>
+        <button id="btnResetFilters" class="btn btn-secondary">Reset Semua Filter</button>
+      </div>
+    </section>
+
+    <!-- Add Custom Maqolah Form Section -->
+    <section class="tambah-form-card" id="tambahFormSection">
+      <div class="card-badge">Kreasi Sendiri</div>
+      <h3><i class="fa-solid fa-feather-pointed"></i> Tulis Hikmah Pilihanmu</h3>
+      <p>Punya maqolah favorit yang belum terdaftar? Tulis di sini untuk ditambahkan secara lokal dalam browser ini!</p>
+      
+      <form id="tambahForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="inputAuthor">Tokoh Pemaqolah <span class="required">*</span></label>
+            <select id="inputAuthor" required>
+              <option value="Sayyidina Ali bin Abi Thalib">Sayyidina Ali bin Abi Thalib</option>
+              <option value="Syaikh Ibnu Atha'illah (Al-Hikam)">Syaikh Ibnu Atha'illah (Al-Hikam)</option>
+              <option value="custom" selected>Karyamu Sendiri / Tokoh Lain</option>
+            </select>
+          </div>
+          <div class="form-group" id="customAuthorGroup">
+            <label for="inputCustomAuthor">Nama Tokoh Kustom</label>
+            <input type="text" id="inputCustomAuthor" placeholder="Misal: Buya Hamka, Jalaluddin Rumi, dll...">
+          </div>
+          <div class="form-group">
+            <label for="inputCategory">Kategori <span class="required">*</span></label>
+            <select id="inputCategory" required>
+              <option value="Ilmu">🧠 Ilmu</option>
+              <option value="Akhlak">🌸 Akhlak</option>
+              <option value="Sabar">⏳ Sabar & Syukur</option>
+              <option value="Tawakkal">🤲 Tawakkal</option>
+              <option value="Kehidupan">🧭 Kehidupan</option>
+              <option value="Ikhlas">💎 Ikhlas</option>
+              <option value="Sosial">👥 Sosial</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="inputArabic">Teks Arab (Opsional)</label>
+          <textarea id="inputArabic" class="rtl" placeholder="Tulis teks Arab di sini jika ada... (مثال: العِلْمُ خَيْرٌ مِنَ المَالِ)" rows="3"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="inputTranslation">Arti / Terjemahan Bahasa Indonesia <span class="required">*</span></label>
+          <textarea id="inputTranslation" placeholder="Tulis arti atau penjelasan nasihat di sini..." rows="3" required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" id="btnResetForm" class="btn btn-light">Batal</button>
+          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-circle-check"></i> Simpan Hikmah</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Overlay Modal for Kocok Amplop Hikmah -->
+  <div class="modal-overlay" id="kocokModal">
+    <div class="modal-card">
+      <div class="modal-decor">🕌✨ Envelope of Wisdom ✨🕌</div>
+      <button class="modal-close" id="btnModalClose">&times;</button>
+      
+      <div class="modal-body" id="modalBody">
+        <!-- Opening animation -->
+        <div id="envelopeAnimation" class="envelope-container">
+          <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-letter">💌</div>
+            <div class="envelope-paper"></div>
+          </div>
+          <p class="anim-status">Membuka amplop hikmah pilihan takdir untukmu...</p>
+        </div>
+        
+        <!-- Displayed Quote -->
+        <div id="modalQuoteContainer" style="display: none;">
+          <div class="modal-author-badge" id="modalAuthorBadge">Pemaqolah</div>
+          <div class="modal-arabic rtl" id="modalArabic">تفسير</div>
+          <div class="modal-translation" id="modalTranslation">Arti</div>
+          <div class="modal-meta">
+            <span id="modalAuthorName">Sayyidina Ali bin Abi Thalib</span>
+            <span class="meta-dot">&bull;</span>
+            <span id="modalCategoryBadge">🧠 Ilmu</span>
+          </div>
+          
+          <div class="modal-actions">
+            <button class="btn btn-secondary btn-sm" id="btnModalCopy"><i class="fa-solid fa-copy"></i> Salin Hikmah</button>
+            <button class="btn btn-success btn-sm" id="btnModalShareWA"><i class="fa-brands fa-whatsapp"></i> Share WA</button>
+            <button class="btn btn-primary btn-sm" id="btnKocokLagi"><i class="fa-solid fa-rotate"></i> Kocok Lagi</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>Dibuat dengan penuh cinta & adab ☕️ untuk kesegaran ruhani harianmu.</p>
+      <p class="footer-links">
+        <a href="readme.md" target="_blank"><i class="fa-solid fa-book"></i> Baca Dokumentasi (README)</a>
+      </p>
+      <p class="copyright">&copy; 2026 Maqolah Hikmah App. Semoga berkah dan bermanfaat! 🌟</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Teks berhasil disalin! 📋</div>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
