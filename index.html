@@ -1,2675 +1,355 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Maqolah Hikmah - 100+ Oase Ruhani Kreatif</title>
+  <title>Maqolah - Untaian Hikmah & Quotes Islami</title>
   
-  <!-- Google Fonts for Playful Latin and Readable Arabic Fonts -->
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Koleksi maqolah, kata mutiara hikmah dari Sayyidina Ali bin Abi Thalib dan Kitab Al-Hikam Syaikh Ibnu Atha'illah. Bagikan, simpan favorit, dan buat kartu quote aesthetic.">
+  <meta name="keywords" content="maqolah, quote islami, kata bijak, al-hikam, ali bin abi thalib, mutiara hikmah, islam">
+  <meta name="author" content="Antigravity">
+  
+  <!-- Favicon -->
+  <link class="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕌</text></svg>">
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
-  <style>
-/* --- DESIGN SYSTEM & CSS VARIABLES --- */
-:root {
-  /* Mode Siang (Light Mode) */
-  --bg-color: #faf6f0;
-  --text-color: #2b3a30;
-  --text-muted: #5e7264;
-  
-  --primary-color: #2d6a4f;
-  --primary-light: #d8f3dc;
-  --primary-dark: #1b4332;
-  
-  --accent-color: #d88f28;
-  --accent-light: #fef5e7;
-  --accent-dark: #b36b13;
-  
-  --card-bg: #ffffff;
-  --card-shadow: 0 8px 24px rgba(45, 106, 79, 0.08);
-  --card-border: 2px solid #eef3f0;
-  
-  --border-radius-sm: 8px;
-  --border-radius-md: 16px;
-  --border-radius-lg: 24px;
-  
-  --font-latin: 'Quicksand', sans-serif;
-  --font-arabic: 'Cairo', sans-serif;
-  
-  --gradient-gold: linear-gradient(135deg, #ffe699 0%, #d88f28 100%);
-  --gradient-teal: linear-gradient(135deg, #7bf0d1 0%, #2d6a4f 100%);
-  --gradient-card: linear-gradient(135deg, #ffffff 0%, #f7faf8 100%);
-  
-  --transition-bouncy: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-}
-
-/* Dark Mode Variables */
-[data-theme="dark"] {
-  --bg-color: #0b1511;
-  --text-color: #e3ede7;
-  --text-muted: #95aaa0;
-  
-  --primary-color: #52b788;
-  --primary-light: #1b3d2f;
-  --primary-dark: #74c69d;
-  
-  --accent-color: #f4a261;
-  --accent-light: #2c1a0e;
-  --accent-dark: #e76f51;
-  
-  --card-bg: #11221b;
-  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-  --card-border: 2px solid #1c352a;
-  
-  --gradient-gold: linear-gradient(135deg, #ffc87c 0%, #f4a261 100%);
-  --gradient-teal: linear-gradient(135deg, #2a9d8f 0%, #52b788 100%);
-  --gradient-card: linear-gradient(135deg, #11221b 0%, #152d24 100%);
-}
-
-/* --- GENERAL STYLES & RESET --- */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: var(--font-latin);
-  background-color: var(--bg-color);
-  color: var(--text-color);
-  line-height: 1.6;
-  position: relative;
-  overflow-x: hidden;
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.container {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-/* Floating Decorative Bubbles */
-.bubble-bg {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -1;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-.bubble {
-  position: absolute;
-  background: var(--primary-color);
-  border-radius: 50%;
-  opacity: 0.04;
-  animation: floatBubble 15s infinite linear;
-}
-
-[data-theme="dark"] .bubble {
-  opacity: 0.02;
-}
-
-@keyframes floatBubble {
-  0% {
-    transform: translateY(100vh) scale(0.5) rotate(0deg);
-  }
-  100% {
-    transform: translateY(-100px) scale(1.2) rotate(360deg);
-  }
-}
-
-/* --- TYPOGRAPHY & RTL --- */
-h1, h2, h3, h4 {
-  font-weight: 700;
-}
-
-.rtl {
-  direction: rtl;
-  font-family: var(--font-arabic);
-  text-align: right;
-  line-height: 1.8;
-}
-
-/* --- BUTTONS --- */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  font-family: var(--font-latin);
-  font-size: 1rem;
-  font-weight: 700;
-  padding: 12px 24px;
-  border-radius: var(--border-radius-md);
-  border: none;
-  cursor: pointer;
-  transition: var(--transition-bouncy);
-  text-decoration: none;
-}
-
-.btn-primary {
-  background-color: var(--primary-color);
-  color: #ffffff;
-  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.2);
-}
-
-.btn-primary:hover {
-  background-color: var(--primary-dark);
-  transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(45, 106, 79, 0.3);
-}
-
-.btn-secondary {
-  background-color: var(--accent-light);
-  color: var(--accent-dark);
-  border: 2px solid var(--accent-color);
-}
-
-.btn-secondary:hover {
-  background-color: var(--accent-color);
-  color: #ffffff;
-  transform: translateY(-3px);
-}
-
-.btn-success {
-  background-color: #25d366;
-  color: #ffffff;
-  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2);
-}
-
-.btn-success:hover {
-  background-color: #128c7e;
-  transform: translateY(-3px);
-}
-
-.btn-light {
-  background-color: var(--primary-light);
-  color: var(--primary-color);
-}
-
-.btn-light:hover {
-  background-color: var(--primary-color);
-  color: #ffffff;
-  transform: translateY(-2px);
-}
-
-.btn-icon {
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  border-radius: 50%;
-}
-
-.btn-shake:hover {
-  animation: shakeBtn 0.5s ease infinite alternate;
-}
-
-@keyframes shakeBtn {
-  0% { transform: translateY(-3px) rotate(-2deg); }
-  100% { transform: translateY(-3px) rotate(2deg); }
-}
-
-/* --- HEADER --- */
-header {
-  background-color: var(--card-bg);
-  border-bottom: 2px solid var(--primary-light);
-  padding: 15px 0;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
-  transition: var(--transition-bouncy);
-}
-
-[data-theme="dark"] header {
-  border-bottom: 2px solid var(--primary-light);
-}
-
-.header-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo-area {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.logo-icon {
-  font-size: 2rem;
-  animation: pulseLogo 2s infinite ease-in-out alternate;
-}
-
-@keyframes pulseLogo {
-  0% { transform: scale(0.95) rotate(-5deg); }
-  100% { transform: scale(1.05) rotate(5deg); }
-}
-
-.logo-text h1 {
-  font-size: 1.6rem;
-  color: var(--primary-color);
-}
-
-.logo-text p {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
-
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-.btn-theme {
-  background-color: var(--primary-light);
-  border: none;
-  font-size: 1.2rem;
-  transition: var(--transition-bouncy);
-}
-
-.btn-theme:hover {
-  transform: scale(1.1) rotate(15deg);
-}
-
-.stat-badge {
-  background: var(--accent-light);
-  border: 2px dashed var(--accent-color);
-  padding: 8px 16px;
-  border-radius: var(--border-radius-md);
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.9rem;
-}
-
-.stat-label {
-  color: var(--text-muted);
-}
-
-.stat-value {
-  color: var(--accent-dark);
-}
-
-/* --- WELCOME HERO BANNER --- */
-.welcome-banner {
-  background: var(--gradient-teal);
-  color: #ffffff;
-  border-radius: var(--border-radius-lg);
-  padding: 40px;
-  margin-top: 30px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
-  box-shadow: 0 12px 30px rgba(45, 106, 79, 0.15);
-  position: relative;
-  overflow: hidden;
-}
-
-.welcome-banner::before {
-  content: "";
-  position: absolute;
-  top: -50px;
-  right: -50px;
-  width: 150px;
-  height: 150px;
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 50%;
-}
-
-.banner-body {
-  flex: 2;
-  z-index: 1;
-}
-
-.banner-body h2 {
-  font-size: 2rem;
-  margin-bottom: 12px;
-  color: #ffe699;
-}
-
-.banner-body p {
-  font-size: 1.1rem;
-  margin-bottom: 25px;
-  opacity: 0.95;
-  line-height: 1.7;
-}
-
-.banner-body strong {
-  color: #ffe699;
-}
-
-.banner-actions {
-  display: flex;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.banner-illustration {
-  flex: 1;
-  max-width: 180px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 1;
-}
-
-.banner-illustration svg {
-  width: 100%;
-  max-height: 160px;
-  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.15));
-  animation: floatIllustration 4s ease-in-out infinite alternate;
-}
-
-@keyframes floatIllustration {
-  0% { transform: translateY(-5px); }
-  100% { transform: translateY(5px); }
-}
-
-/* --- FILTER CARD SECTION --- */
-.filters-card {
-  background-color: var(--card-bg);
-  border: var(--card-border);
-  box-shadow: var(--card-shadow);
-  border-radius: var(--border-radius-lg);
-  padding: 24px;
-  margin-top: 30px;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.search-box {
-  position: relative;
-  width: 100%;
-}
-
-.search-icon {
-  position: absolute;
-  left: 18px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--text-muted);
-  font-size: 1.1rem;
-}
-
-.search-box input {
-  width: 100%;
-  padding: 16px 50px 16px 45px;
-  border-radius: var(--border-radius-md);
-  border: 2px solid var(--primary-light);
-  background-color: var(--bg-color);
-  color: var(--text-color);
-  font-family: var(--font-latin);
-  font-size: 1.05rem;
-  font-weight: 500;
-  outline: none;
-  transition: var(--transition-bouncy);
-}
-
-.search-box input:focus {
-  border-color: var(--primary-color);
-  box-shadow: 0 0 10px rgba(45, 106, 79, 0.15);
-}
-
-.btn-clear {
-  position: absolute;
-  right: 18px;
-  top: 50%;
-  transform: translateY(-50%);
-  border: none;
-  background: none;
-  color: var(--text-muted);
-  cursor: pointer;
-  font-size: 1.2rem;
-  transition: var(--transition-bouncy);
-}
-
-.btn-clear:hover {
-  color: var(--accent-dark);
-}
-
-.filter-group {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.filter-group label {
-  font-weight: 700;
-  color: var(--primary-color);
-  min-width: 90px;
-  font-size: 0.95rem;
-}
-
-.filter-options {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.category-scroll {
-  flex-wrap: wrap;
-}
-
-.filter-btn {
-  background-color: var(--bg-color);
-  color: var(--text-muted);
-  border: 2px solid var(--primary-light);
-  padding: 8px 16px;
-  border-radius: 20px;
-  font-family: var(--font-latin);
-  font-weight: 600;
-  font-size: 0.9rem;
-  cursor: pointer;
-  transition: var(--transition-bouncy);
-}
-
-.filter-btn:hover {
-  border-color: var(--primary-color);
-  color: var(--primary-color);
-  transform: scale(1.05);
-}
-
-.filter-btn.active {
-  background-color: var(--primary-color);
-  border-color: var(--primary-color);
-  color: #ffffff;
-  box-shadow: 0 4px 10px rgba(45, 106, 79, 0.15);
-}
-
-/* Tabs: Semua vs Favorit */
-.filter-tabs {
-  display: flex;
-  border-bottom: 2px solid var(--primary-light);
-  margin-top: 10px;
-  gap: 10px;
-}
-
-.tab-btn {
-  background: none;
-  border: none;
-  padding: 12px 20px;
-  font-family: var(--font-latin);
-  font-weight: 700;
-  font-size: 1rem;
-  color: var(--text-muted);
-  cursor: pointer;
-  border-bottom: 3px solid transparent;
-  margin-bottom: -2px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  transition: var(--transition-bouncy);
-}
-
-.tab-btn:hover {
-  color: var(--primary-color);
-}
-
-.tab-btn.active {
-  color: var(--primary-color);
-  border-bottom-color: var(--primary-color);
-}
-
-/* --- MAQOLAH GRID & CARDS --- */
-.cards-grid-container {
-  margin-top: 35px;
-}
-
-.grid-header {
-  margin-bottom: 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.grid-header h3 {
-  color: var(--primary-color);
-  font-size: 1.4rem;
-}
-
-.grid-header p {
-  color: var(--text-muted);
-  font-size: 0.95rem;
-}
-
-.maqolah-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 25px;
-}
-
-/* Card Styling */
-.maqolah-card {
-  background: var(--gradient-card);
-  border: var(--card-border);
-  box-shadow: var(--card-shadow);
-  border-radius: var(--border-radius-lg);
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  position: relative;
-  transition: var(--transition-bouncy);
-  min-height: 280px;
-}
-
-.maqolah-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 14px 30px rgba(45, 106, 79, 0.12);
-  border-color: var(--primary-color);
-}
-
-/* Card Badges */
-.card-badges {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 18px;
-}
-
-.badge-tokoh {
-  font-size: 0.8rem;
-  font-weight: 700;
-  padding: 5px 12px;
-  border-radius: 12px;
-  text-transform: uppercase;
-}
-
-.badge-tokoh.ali {
-  background-color: var(--accent-light);
-  color: var(--accent-dark);
-}
-
-.badge-tokoh.hikam {
-  background-color: var(--primary-light);
-  color: var(--primary-color);
-}
-
-.badge-tokoh.user-made {
-  background-color: #fce8e6;
-  color: #d9381e;
-}
-
-.badge-cat {
-  font-size: 0.8rem;
-  font-weight: 700;
-  background-color: var(--bg-color);
-  color: var(--text-muted);
-  padding: 5px 12px;
-  border-radius: 12px;
-}
-
-/* Arabic Text Style */
-.card-arabic {
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--primary-dark);
-  margin-bottom: 16px;
-  line-height: 1.9;
-  word-wrap: break-word;
-  max-width: 100%;
-}
-
-[data-theme="dark"] .card-arabic {
-  color: var(--primary-dark);
-}
-
-/* Translation Style */
-.card-translation {
-  font-size: 1rem;
-  font-weight: 500;
-  color: var(--text-color);
-  margin-bottom: 20px;
-  line-height: 1.6;
-  flex-grow: 1;
-  font-style: italic;
-}
-
-/* Card Actions */
-.card-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid var(--primary-light);
-  padding-top: 15px;
-  margin-top: auto;
-}
-
-.action-btns {
-  display: flex;
-  gap: 8px;
-}
-
-.action-btn {
-  background: var(--bg-color);
-  border: 1px solid var(--primary-light);
-  color: var(--text-muted);
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: var(--transition-bouncy);
-}
-
-.action-btn:hover {
-  background-color: var(--primary-color);
-  color: #ffffff;
-  border-color: var(--primary-color);
-  transform: scale(1.1);
-}
-
-.action-btn.btn-whatsapp:hover {
-  background-color: #25d366;
-  border-color: #25d366;
-}
-
-.btn-fav {
-  border: none;
-  background: none;
-  cursor: pointer;
-  font-size: 1.4rem;
-  color: var(--text-muted);
-  transition: var(--transition-bouncy);
-  display: flex;
-  align-items: center;
-}
-
-.btn-fav:hover {
-  transform: scale(1.2);
-}
-
-.btn-fav.active {
-  color: #e63946;
-  animation: heartPop 0.3s ease-out;
-}
-
-@keyframes heartPop {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.3); }
-  100% { transform: scale(1); }
-}
-
-/* No Results Warning */
-.no-results {
-  text-align: center;
-  padding: 60px 20px;
-  background: var(--card-bg);
-  border-radius: var(--border-radius-lg);
-  border: 2px dashed var(--primary-light);
-  margin-top: 20px;
-}
-
-.no-results-icon {
-  font-size: 3rem;
-  margin-bottom: 15px;
-}
-
-.no-results h4 {
-  font-size: 1.3rem;
-  margin-bottom: 8px;
-  color: var(--primary-color);
-}
-
-.no-results p {
-  color: var(--text-muted);
-  margin-bottom: 20px;
-}
-
-/* --- ADD CUSTOM MAQOLAH FORM --- */
-.tambah-form-card {
-  background-color: var(--card-bg);
-  border: 3px dashed var(--accent-color);
-  border-radius: var(--border-radius-lg);
-  padding: 35px;
-  margin-top: 50px;
-  position: relative;
-  box-shadow: var(--card-shadow);
-}
-
-.card-badge {
-  position: absolute;
-  top: -15px;
-  left: 30px;
-  background-color: var(--accent-color);
-  color: #ffffff;
-  padding: 6px 16px;
-  border-radius: 12px;
-  font-weight: 700;
-  font-size: 0.85rem;
-  box-shadow: 0 4px 10px rgba(216, 143, 40, 0.2);
-}
-
-.tambah-form-card h3 {
-  color: var(--accent-dark);
-  font-size: 1.5rem;
-  margin-bottom: 8px;
-}
-
-.tambah-form-card p {
-  color: var(--text-muted);
-  margin-bottom: 25px;
-}
-
-.form-group {
-  margin-bottom: 20px;
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 20px;
-}
-
-label {
-  display: block;
-  font-weight: 700;
-  color: var(--text-color);
-  margin-bottom: 8px;
-  font-size: 0.95rem;
-}
-
-.required {
-  color: #e63946;
-}
-
-input[type="text"], select, textarea {
-  width: 100%;
-  padding: 14px;
-  border-radius: var(--border-radius-md);
-  border: 2px solid var(--primary-light);
-  background-color: var(--bg-color);
-  color: var(--text-color);
-  font-family: var(--font-latin);
-  font-size: 1rem;
-  outline: none;
-  transition: var(--transition-bouncy);
-}
-
-input:focus, select:focus, textarea:focus {
-  border-color: var(--accent-color);
-}
-
-textarea.rtl {
-  font-family: var(--font-arabic);
-  font-size: 1.2rem;
-  text-align: right;
-  direction: rtl;
-}
-
-.form-actions {
-  display: flex;
-  justify-content: flex-end;
-  gap: 15px;
-  margin-top: 25px;
-}
-
-/* --- OVERLAY MODAL STYLES --- */
-.modal-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(11, 21, 17, 0.6);
-  backdrop-filter: blur(8px);
-  z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.4s ease;
-}
-
-.modal-overlay.open {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.modal-card {
-  background: var(--gradient-card);
-  border: 4px solid var(--accent-color);
-  border-radius: var(--border-radius-lg);
-  width: 100%;
-  max-width: 550px;
-  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
-  position: relative;
-  overflow: hidden;
-  transform: translateY(40px) scale(0.9);
-  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-}
-
-.modal-overlay.open .modal-card {
-  transform: translateY(0) scale(1);
-}
-
-.modal-decor {
-  background: var(--accent-color);
-  color: #ffffff;
-  padding: 12px;
-  text-align: center;
-  font-weight: 700;
-  font-size: 0.9rem;
-  letter-spacing: 2px;
-}
-
-.modal-close {
-  position: absolute;
-  top: 40px;
-  right: 20px;
-  background: none;
-  border: none;
-  font-size: 2rem;
-  cursor: pointer;
-  color: var(--text-muted);
-  transition: var(--transition-bouncy);
-  z-index: 10;
-}
-
-.modal-close:hover {
-  color: var(--accent-dark);
-  transform: scale(1.1);
-}
-
-.modal-body {
-  padding: 35px;
-  text-align: center;
-}
-
-/* Envelope Kocok Animation */
-.envelope-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 15px;
-  padding: 20px 0;
-}
-
-.envelope {
-  font-size: 4.5rem;
-  position: relative;
-  animation: jitterEnvelope 0.6s infinite alternate;
-}
-
-@keyframes jitterEnvelope {
-  0% { transform: scale(1) rotate(-3deg); }
-  100% { transform: scale(1.08) rotate(3deg); }
-}
-
-.anim-status {
-  color: var(--text-muted);
-  font-weight: 600;
-}
-
-/* Modal Quote Area */
-.modal-author-badge {
-  display: inline-block;
-  background-color: var(--accent-light);
-  color: var(--accent-dark);
-  font-size: 0.85rem;
-  font-weight: 700;
-  padding: 6px 16px;
-  border-radius: 20px;
-  text-transform: uppercase;
-  margin-bottom: 20px;
-}
-
-.modal-arabic {
-  font-size: 2rem;
-  line-height: 2;
-  color: var(--primary-dark);
-  margin-bottom: 20px;
-  text-align: center;
-  direction: rtl;
-}
-
-.modal-translation {
-  font-size: 1.15rem;
-  font-weight: 500;
-  font-style: italic;
-  margin-bottom: 25px;
-  color: var(--text-color);
-  line-height: 1.7;
-}
-
-.modal-meta {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-  font-weight: 600;
-  margin-bottom: 30px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-}
-
-.meta-dot {
-  color: var(--accent-color);
-}
-
-.modal-actions {
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.btn-sm {
-  padding: 8px 16px;
-  font-size: 0.9rem;
-}
-
-/* --- FOOTER --- */
-footer {
-  background-color: var(--primary-dark);
-  color: #ffffff;
-  padding: 40px 0;
-  margin-top: 80px;
-  text-align: center;
-  border-top: 4px solid var(--accent-color);
-}
-
-.footer-content {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
-
-.footer-links a {
-  color: var(--primary-light);
-  text-decoration: none;
-  font-weight: 600;
-  transition: var(--transition-bouncy);
-}
-
-.footer-links a:hover {
-  color: var(--accent-color);
-  text-decoration: underline;
-}
-
-.copyright {
-  font-size: 0.85rem;
-  opacity: 0.6;
-}
-
-/* --- TOAST NOTIFICATION --- */
-.toast {
-  position: fixed;
-  bottom: 30px;
-  left: 50%;
-  transform: translateX(-50%) translateY(100px);
-  background-color: var(--text-color);
-  color: var(--bg-color);
-  padding: 12px 24px;
-  border-radius: 30px;
-  font-weight: 700;
-  z-index: 2000;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  pointer-events: none;
-}
-
-.toast.show {
-  transform: translateX(-50%) translateY(0);
-}
-
-/* --- RESPONSIVE BREAKPOINTS --- */
-@media (max-width: 768px) {
-  .welcome-banner {
-    flex-direction: column;
-    padding: 30px 20px;
-    text-align: center;
-  }
-  
-  .banner-actions {
-    justify-content: center;
-  }
-  
-  .banner-illustration {
-    max-width: 130px;
-  }
-  
-  .header-container {
-    flex-direction: column;
-    align-items: stretch;
-    text-align: center;
-  }
-  
-  .logo-area {
-    flex-direction: column;
-    gap: 5px;
-  }
-  
-  .header-actions {
-    justify-content: space-between;
-  }
-  
-  .filter-group {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
-  
-  .maqolah-grid {
-    grid-template-columns: 1fr;
-  }
-  
-  .tambah-form-card {
-    padding: 24px;
-  }
-  
-  .form-actions {
-    justify-content: stretch;
-    flex-direction: column-reverse;
-  }
-  
-  .form-actions button {
-    width: 100%;
-  }
-}
-
-  </style>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  
-  <!-- Sparkles/Floating Elements Background -->
-  <div class="bubble-bg" id="bubbleBg"></div>
 
-  <!-- App Header -->
-  <header>
-    <div class="container header-container">
-      <div class="logo-area">
-        <div class="logo-icon">✨🕌✨</div>
-        <div class="logo-text">
-          <h1>Maqolah Hikmah</h1>
-          <p>Oase Ruhani Santai Tapi Bikin Adem 🌸</p>
-        </div>
-      </div>
-      
-      <!-- Theme Toggle & Stats -->
-      <div class="header-actions">
-        <button id="themeToggle" class="btn btn-icon btn-theme" title="Ubah Mode Layar">
-          <span id="themeToggleIcon">🌙</span>
-        </button>
-        <div class="stat-badge">
-          <span class="stat-label">Total Hikmah:</span>
-          <span class="stat-value" id="totalCount">100</span>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Content Area -->
-  <main class="container">
+  <!-- App Container -->
+  <div class="app-container">
     
-    <!-- Welcome banner / Hero -->
-    <section class="welcome-banner">
-      <div class="banner-body">
-        <h2>Assalamu'alaikum, Sobat Hijrah! 👋</h2>
-        <p>Siap disiram kesegaran ruhani hari ini? Yuk temukan nasihat-nasihat penuh cinta dan kedalaman makna dari <strong>Sayyidina Ali bin Abi Thalib RA</strong> dan <strong>Syaikh Ibnu Atha'illah (Al-Hikam)</strong>. Dibaca santai, diresapi di hati, diamalkan pelan-pelan.</p>
-        <div class="banner-actions">
-          <button id="btnKocok" class="btn btn-primary btn-shake">
-            <i class="fa-solid fa-wand-magic-sparkles"></i> Kocok Amplop Hikmah
+    <!-- Top Header -->
+    <header class="main-header">
+      <div class="header-content container">
+        <div class="logo-area">
+          <div class="logo-icon">
+            <svg viewBox="0 0 100 100" class="mosque-svg">
+              <path d="M50 5 C50 5 44 20 44 28 C44 32 46 36 50 36 C54 36 56 32 56 28 C56 20 50 5 50 5 Z" fill="currentColor"/>
+              <path d="M35 30 C35 30 25 45 25 55 C25 62 30 68 35 68 C40 68 45 62 45 55 C45 45 35 30 35 30 Z" fill="currentColor" opacity="0.8"/>
+              <path d="M65 30 C65 30 55 45 55 55 C55 62 60 68 65 68 C70 68 75 62 75 55 C75 45 65 30 65 30 Z" fill="currentColor" opacity="0.8"/>
+              <rect x="20" y="68" width="60" height="22" rx="4" fill="currentColor" opacity="0.9"/>
+              <path d="M42 68 V55 H58 V68" fill="none" stroke="var(--bg-card)" stroke-width="4"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <h1>Maqolah</h1>
+            <p>Untaian Hikmah Islami</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <!-- Stats Button -->
+          <button id="btn-stats" class="action-btn" title="Statistik Data" aria-label="Statistik">
+            <i class="fa-solid fa-chart-pie"></i>
           </button>
-          <a href="#tambahFormSection" class="btn btn-secondary">
-            <i class="fa-solid fa-pen-nib"></i> Tulis Hikmah Baru
-          </a>
+          
+          <!-- Theme Switcher -->
+          <button id="theme-toggle" class="action-btn" title="Ubah Tema" aria-label="Ubah Tema">
+            <i class="fa-solid fa-moon theme-icon-dark"></i>
+            <i class="fa-solid fa-sun theme-icon-light"></i>
+          </button>
         </div>
       </div>
-      <div class="banner-illustration">
-        <!-- Playful Islamic geometric SVG -->
-        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#ffe699"/>
-              <stop offset="100%" stop-color="#d88f28"/>
-            </linearGradient>
-            <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#7bf0d1"/>
-              <stop offset="100%" stop-color="#1b5a4b"/>
-            </linearGradient>
-          </defs>
-          <circle cx="50" cy="50" r="45" fill="url(#tealGrad)" opacity="0.15"/>
-          <path d="M 50,10 L 62,35 L 88,38 L 68,57 L 73,83 L 50,70 L 27,83 L 32,57 L 12,38 L 38,35 Z" fill="url(#goldGrad)" />
-          <circle cx="50" cy="50" r="15" fill="#ffffff" opacity="0.2"/>
-          <path d="M50 35 L50 65 M35 50 L65 50" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-      </div>
-    </section>
+    </header>
 
-    <!-- Filters Section -->
-    <section class="filters-card">
-      <div class="search-box">
-        <i class="fa-solid fa-magnifying-glass search-icon"></i>
-        <input type="text" id="searchInput" placeholder="Cari hikmah, kata terjemahan, atau pemaqolah...">
-        <button id="btnClearSearch" class="btn-clear" style="display:none;"><i class="fa-solid fa-circle-xmark"></i></button>
-      </div>
-
-      <div class="filter-group">
-        <label><i class="fa-solid fa-user-tie"></i> Tokoh:</label>
-        <div class="filter-options" id="authorFilters">
-          <button class="filter-btn active" data-author="all">Semua Tokoh</button>
-          <button class="filter-btn" data-author="Sayyidina Ali bin Abi Thalib">Sayyidina Ali</button>
-          <button class="filter-btn" data-author="Syaikh Ibnu Atha'illah (Al-Hikam)">Al-Hikam</button>
-          <button class="filter-btn" data-author="custom">Karyamu Sendiri ✨</button>
-        </div>
-      </div>
-
-      <div class="filter-group">
-        <label><i class="fa-solid fa-tags"></i> Kategori:</label>
-        <div class="filter-options category-scroll" id="categoryFilters">
-          <button class="filter-btn active" data-category="all">Semua Kategori</button>
-          <button class="filter-btn" data-category="Ilmu">🧠 Ilmu</button>
-          <button class="filter-btn" data-category="Akhlak">🌸 Akhlak</button>
-          <button class="filter-btn" data-category="Sabar">⏳ Sabar & Syukur</button>
-          <button class="filter-btn" data-category="Tawakkal">🤲 Tawakkal</button>
-          <button class="filter-btn" data-category="Kehidupan">🧭 Kehidupan</button>
-          <button class="filter-btn" data-category="Ikhlas">💎 Ikhlas</button>
-          <button class="filter-btn" data-category="Sosial">👥 Sosial</button>
-        </div>
-      </div>
-
-      <div class="filter-tabs">
-        <button id="tabAll" class="tab-btn active"><i class="fa-solid fa-book-open"></i> Semua Maqolah</button>
-        <button id="tabFavorites" class="tab-btn"><i class="fa-solid fa-heart"></i> Hikmah Favoritku (<span id="favCount">0</span>)</button>
-      </div>
-    </section>
-
-    <!-- Maqolah Cards Grid -->
-    <section class="cards-grid-container">
-      <div class="grid-header">
-        <h3 id="gridTitle">Menampilkan Semua Maqolah</h3>
-        <p id="gridSubtitle">Menampilkan 100 dari 100 hikmah</p>
-      </div>
-      <div class="maqolah-grid" id="maqolahGrid">
-        <!-- Dynamically populated by JS -->
-      </div>
-      <div class="no-results" id="noResults" style="display: none;">
-        <div class="no-results-icon">🤷‍♂️🌻</div>
-        <h4>Waduh, Nggak Ketemu...</h4>
-        <p>Kata kunci atau filter yang kamu cari tidak membuahkan hasil. Coba cari kata kunci lain!</p>
-        <button id="btnResetFilters" class="btn btn-secondary">Reset Semua Filter</button>
-      </div>
-    </section>
-
-    <!-- Add Custom Maqolah Form Section -->
-    <section class="tambah-form-card" id="tambahFormSection">
-      <div class="card-badge">Kreasi Sendiri</div>
-      <h3><i class="fa-solid fa-feather-pointed"></i> Tulis Hikmah Pilihanmu</h3>
-      <p>Punya maqolah favorit yang belum terdaftar? Tulis di sini untuk ditambahkan secara lokal dalam browser ini!</p>
-      
-      <form id="tambahForm">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="inputAuthor">Tokoh Pemaqolah <span class="required">*</span></label>
-            <select id="inputAuthor" required>
-              <option value="Sayyidina Ali bin Abi Thalib">Sayyidina Ali bin Abi Thalib</option>
-              <option value="Syaikh Ibnu Atha'illah (Al-Hikam)">Syaikh Ibnu Atha'illah (Al-Hikam)</option>
-              <option value="custom" selected>Karyamu Sendiri / Tokoh Lain</option>
-            </select>
+    <!-- Hero / Highlight Section -->
+    <section class="hero-section container">
+      <div class="hero-grid">
+        <div class="hero-text-content">
+          <span class="badge badge-accent"><i class="fa-solid fa-star"></i> Hikmah Hari Ini</span>
+          <h2 class="hero-title">Santapan Jiwa dan Penyejuk Hati</h2>
+          <p class="hero-subtitle">Resapi kalam bertuah penuh hikmah dari para pembesar umat untuk membimbing kehidupan sehari-hari.</p>
+          
+          <div class="hero-cta-group">
+            <button id="btn-shuffle" class="btn btn-primary">
+              <i class="fa-solid fa-shuffle"></i> Acak Quote
+            </button>
+            <button id="btn-goto-collection" class="btn btn-secondary">
+              <i class="fa-solid fa-book-open"></i> Telusuri Koleksi
+            </button>
           </div>
-          <div class="form-group" id="customAuthorGroup">
-            <label for="inputCustomAuthor">Nama Tokoh Kustom</label>
-            <input type="text" id="inputCustomAuthor" placeholder="Misal: Buya Hamka, Jalaluddin Rumi, dll...">
-          </div>
-          <div class="form-group">
-            <label for="inputCategory">Kategori <span class="required">*</span></label>
-            <select id="inputCategory" required>
-              <option value="Ilmu">🧠 Ilmu</option>
-              <option value="Akhlak">🌸 Akhlak</option>
-              <option value="Sabar">⏳ Sabar & Syukur</option>
-              <option value="Tawakkal">🤲 Tawakkal</option>
-              <option value="Kehidupan">🧭 Kehidupan</option>
-              <option value="Ikhlas">💎 Ikhlas</option>
-              <option value="Sosial">👥 Sosial</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="inputArabic">Teks Arab (Opsional)</label>
-          <textarea id="inputArabic" class="rtl" placeholder="Tulis teks Arab di sini jika ada... (مثال: العِلْمُ خَيْرٌ مِنَ المَالِ)" rows="3"></textarea>
-        </div>
-
-        <div class="form-group">
-          <label for="inputTranslation">Arti / Terjemahan Bahasa Indonesia <span class="required">*</span></label>
-          <textarea id="inputTranslation" placeholder="Tulis arti atau penjelasan nasihat di sini..." rows="3" required></textarea>
-        </div>
-
-        <div class="form-actions">
-          <button type="button" id="btnResetForm" class="btn btn-light">Batal</button>
-          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-circle-check"></i> Simpan Hikmah</button>
-        </div>
-      </form>
-    </section>
-
-  </main>
-
-  <!-- Overlay Modal for Kocok Amplop Hikmah -->
-  <div class="modal-overlay" id="kocokModal">
-    <div class="modal-card">
-      <div class="modal-decor">🕌✨ Envelope of Wisdom ✨🕌</div>
-      <button class="modal-close" id="btnModalClose">&times;</button>
-      
-      <div class="modal-body" id="modalBody">
-        <!-- Opening animation -->
-        <div id="envelopeAnimation" class="envelope-container">
-          <div class="envelope">
-            <div class="envelope-flap"></div>
-            <div class="envelope-letter">💌</div>
-            <div class="envelope-paper"></div>
-          </div>
-          <p class="anim-status">Membuka amplop hikmah pilihan takdir untukmu...</p>
         </div>
         
-        <!-- Displayed Quote -->
-        <div id="modalQuoteContainer" style="display: none;">
-          <div class="modal-author-badge" id="modalAuthorBadge">Pemaqolah</div>
-          <div class="modal-arabic rtl" id="modalArabic">تفسير</div>
-          <div class="modal-translation" id="modalTranslation">Arti</div>
-          <div class="modal-meta">
-            <span id="modalAuthorName">Sayyidina Ali bin Abi Thalib</span>
-            <span class="meta-dot">&bull;</span>
-            <span id="modalCategoryBadge">🧠 Ilmu</span>
+        <!-- Highlight Quote Card -->
+        <div class="highlight-card-wrapper">
+          <div id="highlight-quote-card" class="maqolah-card featured">
+            <div class="card-loader"></div>
+            <div class="card-header-meta">
+              <span class="card-category" id="hl-category">Ilmu</span>
+              <span class="card-author-badge" id="hl-author-badge">Sayyidina Ali</span>
+            </div>
+            
+            <div class="card-body">
+              <p class="arabic-text" id="hl-arabic">العِلْمُ خَيْرٌ مِنَ المَالِ، العِلْمُ يَحْرُسُكَ وَأَنْتَ تَحْرُسُ المَالِ</p>
+              <p class="translation-text" id="hl-translation">"Ilmu itu lebih baik daripada harta. Ilmu menjagamu, sedangkan kamu harus menjaga harta."</p>
+            </div>
+            
+            <div class="card-footer">
+              <div class="author-info">
+                <span class="author-name" id="hl-author">Sayyidina Ali bin Abi Thalib</span>
+              </div>
+              <div class="card-actions">
+                <button class="card-action-btn btn-speak" title="Dengarkan Suara" aria-label="Dengarkan"><i class="fa-solid fa-volume-high"></i></button>
+                <button class="card-action-btn btn-copy" title="Salin Teks" aria-label="Salin"><i class="fa-solid fa-copy"></i></button>
+                <button class="card-action-btn btn-favorite" title="Simpan ke Favorit" aria-label="Favorit"><i class="fa-regular fa-bookmark"></i></button>
+                <button class="card-action-btn btn-share" title="Bagikan sebagai Gambar" aria-label="Bagikan"><i class="fa-solid fa-share-nodes"></i></button>
+              </div>
+            </div>
           </div>
-          
-          <div class="modal-actions">
-            <button class="btn btn-secondary btn-sm" id="btnModalCopy"><i class="fa-solid fa-copy"></i> Salin Hikmah</button>
-            <button class="btn btn-success btn-sm" id="btnModalShareWA"><i class="fa-brands fa-whatsapp"></i> Share WA</button>
-            <button class="btn btn-primary btn-sm" id="btnKocokLagi"><i class="fa-solid fa-rotate"></i> Kocok Lagi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Workspace -->
+    <main class="main-content container" id="koleksi">
+      
+      <!-- Filter Bar -->
+      <section class="control-panel">
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="search-input" placeholder="Cari hikmah, terjemahan, tokoh, atau topik...">
+          <button id="clear-search" class="clear-btn" style="display: none;"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="layout-toggle-wrapper">
+          <span class="layout-label">Tampilan:</span>
+          <button id="layout-grid" class="layout-btn active" title="Grid View"><i class="fa-solid fa-grip-both"></i></button>
+          <button id="layout-list" class="layout-btn" title="List View"><i class="fa-solid fa-list"></i></button>
+        </div>
+      </section>
+
+      <!-- Main Layout Grid (Sidebar + Quotes List) -->
+      <div class="content-layout">
+        
+        <!-- Sidebar filters -->
+        <aside class="sidebar-filters">
+          <div class="filter-section">
+            <h3 class="filter-title"><i class="fa-solid fa-sliders"></i> Penyaring</h3>
+            <ul class="filter-list">
+              <li>
+                <button class="filter-item active" data-filter="all">
+                  <span class="filter-item-name"><i class="fa-solid fa-quote-left"></i> Semua Maqolah</span>
+                  <span class="count-badge" id="count-all">0</span>
+                </button>
+              </li>
+              <li>
+                <button class="filter-item" data-filter="favorites" id="filter-favorites">
+                  <span class="filter-item-name"><i class="fa-solid fa-bookmark"></i> Favorit Saya</span>
+                  <span class="count-badge" id="count-favorites">0</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="filter-section">
+            <h3 class="filter-title"><i class="fa-solid fa-user-tie"></i> Tokoh / Sumber</h3>
+            <div class="filter-tags" id="author-filters">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <div class="filter-section">
+            <h3 class="filter-title"><i class="fa-solid fa-tags"></i> Kategori</h3>
+            <div class="filter-tags" id="category-filters">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- Quotes Section -->
+        <section class="quotes-display-area">
+          <div class="display-header">
+            <h3 id="display-title">Semua Maqolah</h3>
+            <span class="results-info" id="results-info">Menampilkan 0 hasil</span>
+          </div>
+
+          <!-- Active Filters Chips -->
+          <div id="active-filters-chips" class="active-chips-container" style="display: none;">
+            <!-- Dynamically populated -->
+            <button id="btn-reset-filters" class="reset-chip-btn">Hapus Semua <i class="fa-solid fa-times"></i></button>
+          </div>
+
+          <!-- Empty State -->
+          <div id="empty-state" class="empty-state" style="display: none;">
+            <div class="empty-icon"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <h4>Tidak Ada Maqolah Ditemukan</h4>
+            <p>Cobalah mengganti kata kunci pencarian Anda atau mengatur ulang penyaring.</p>
+            <button id="btn-reset-empty" class="btn btn-primary btn-sm">Reset Pencarian</button>
+          </div>
+
+          <!-- Quotes Container -->
+          <div id="quotes-grid" class="quotes-grid grid-layout">
+            <!-- Dynamically populated -->
+          </div>
+
+          <!-- Pagination / Load More -->
+          <div id="pagination-container" class="pagination-wrapper">
+            <button id="btn-load-more" class="btn btn-secondary">
+              Tampilkan Lebih Banyak <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>Maqolah</h3>
+          <p>Kumpulan kata hikmah, nasihat, dan maqolah islami pilihan untuk memperkaya ruhani dan menata hati.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Sumber Data</h4>
+          <ul>
+            <li>Sayyidina Ali bin Abi Thalib</li>
+            <li>Kitab Al-Hikam (Syaikh Ibnu Atha'illah)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aplikasi Maqolah. Dibuat dengan cinta dan kedamaian.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Share / Image Generator Modal -->
+  <div id="share-modal" class="modal">
+    <div class="modal-content modal-lg">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-palette"></i> Buat Kartu Quote Aesthetic</h3>
+        <button class="close-modal-btn" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body share-modal-body">
+        
+        <!-- Live Preview Area -->
+        <div class="canvas-preview-wrapper">
+          <div class="canvas-container">
+            <canvas id="quote-canvas" width="800" height="800"></canvas>
+          </div>
+          <p class="preview-hint"><i class="fa-solid fa-circle-info"></i> Gunakan tombol di samping untuk mengubah gaya kartu sebelum mengunduh.</p>
+        </div>
+
+        <!-- Customizer Controls -->
+        <div class="canvas-controls">
+          <div class="control-group">
+            <label class="control-label">Pilih Tema Background</label>
+            <div class="theme-presets">
+              <button class="preset-btn active" data-preset="emerald" style="background: linear-gradient(135deg, #0f342e, #051412);" title="Emerald Deep">
+                <span class="preset-name">Emerald</span>
+              </button>
+              <button class="preset-btn" data-preset="midnight" style="background: linear-gradient(135deg, #0d1b2a, #1b263b);" title="Midnight Blue">
+                <span class="preset-name">Midnight</span>
+              </button>
+              <button class="preset-btn" data-preset="gold" style="background: linear-gradient(135deg, #2c1a04, #0f0700);" title="Golden Amber">
+                <span class="preset-name">Amber</span>
+              </button>
+              <button class="preset-btn" data-preset="lavender" style="background: linear-gradient(135deg, #2b102b, #120312);" title="Royal Plum">
+                <span class="preset-name">Plum</span>
+              </button>
+              <button class="preset-btn" data-preset="minimal-light" style="background: linear-gradient(135deg, #f4f7f6, #e2e8f0);" title="Warm Light">
+                <span class="preset-name" style="color: #333;">Light</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label">Aksen Ornamen</label>
+            <div class="ornament-selectors">
+              <label class="radio-label">
+                <input type="radio" name="ornament" value="mandala" checked>
+                <span>Mandala Islami</span>
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="ornament" value="corner">
+                <span>Pojok Klasik</span>
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="ornament" value="none">
+                <span>Tanpa Ornamen</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label">Ukuran Teks</label>
+            <div class="range-wrapper">
+              <input type="range" id="text-size-slider" min="16" max="28" value="22">
+              <span id="text-size-val">22px</span>
+            </div>
+          </div>
+
+          <div class="canvas-action-buttons">
+            <button id="btn-download-image" class="btn btn-primary btn-block">
+              <i class="fa-solid fa-download"></i> Unduh Gambar (PNG)
+            </button>
+            <button id="btn-copy-quote-text" class="btn btn-secondary btn-block">
+              <i class="fa-solid fa-copy"></i> Salin Teks Saja
+            </button>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-content">
-      <p>Dibuat dengan penuh cinta & adab ☕️ untuk kesegaran ruhani harianmu.</p>
-      <p class="footer-links">
-        <a href="readme.md" target="_blank"><i class="fa-solid fa-book"></i> Baca Dokumentasi (README)</a>
-      </p>
-      <p class="copyright">&copy; 2026 Maqolah Hikmah App. Semoga berkah dan bermanfaat! 🌟</p>
+  <!-- Stats Modal -->
+  <div id="stats-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-chart-pie"></i> Statistik Maqolah</h3>
+        <button class="close-modal-btn" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="stats-overview">
+          <div class="stat-card">
+            <div class="stat-num" id="stat-total-quotes">100</div>
+            <div class="stat-lbl">Total Maqolah</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-total-authors">2</div>
+            <div class="stat-lbl">Tokoh Masyhur</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-total-categories">8</div>
+            <div class="stat-lbl">Kategori Topik</div>
+          </div>
+        </div>
+
+        <div class="chart-section">
+          <h4>Distribusi Kategori</h4>
+          <div class="bar-chart-container" id="category-chart-bars">
+            <!-- Filled via JS -->
+          </div>
+        </div>
+
+        <div class="chart-section">
+          <h4>Distribusi Tokoh</h4>
+          <div class="bar-chart-container" id="author-chart-bars">
+            <!-- Filled via JS -->
+          </div>
+        </div>
+      </div>
     </div>
-  </footer>
+  </div>
 
   <!-- Toast Notification -->
-  <div class="toast" id="toast">Teks berhasil disalin! 📋</div>
+  <div id="toast" class="toast">
+    <span id="toast-message">Pesan notifikasi</span>
+  </div>
 
-  <!-- Scripts -->
-  <script>
-// Data 100 Maqolah - Sayyidina Ali bin Abi Thalib & Kitab Al-Hikam
-// Generated dynamically. Feel free to expand or edit this array!
-
-const maqolahData = [
-  {
-    "id": 1,
-    "arabic": "العِلْمُ خَيْرٌ مِنَ المَالِ، العِلْمُ يَحْرُسُكَ وَأَنْتَ تَحْرُسُ المَالِ",
-    "translation": "Ilmu itu lebih baik daripada harta. Ilmu menjagamu, sedangkan kamu harus menjaga harta.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 2,
-    "arabic": "لَا رَاحَةَ لِحَسُودٍ، وَلَا وَفَاءَ لِمَلُولٍ",
-    "translation": "Tidak ada ketenangan bagi orang yang pendengki, dan tidak ada kesetiaan bagi orang yang cepat bosan.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 3,
-    "arabic": "عَلَيْكَ بِالصَّبْرِ فَإِنَّهُ قَبْرُ المَعَائِبِ",
-    "translation": "Hendaklah kamu bersabar, karena kesabaran adalah kuburan bagi segala aib.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sabar"
-  },
-  {
-    "id": 4,
-    "arabic": "الدَّهْرُ يَوْمَانِ: يَوْمٌ لَكَ وَيَوْمٌ عَلَيْكَ",
-    "translation": "Waktu itu ada dua hari: satu hari berpihak padamu (beruntung), dan satu hari lagi melawanmu (sulit).",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 5,
-    "arabic": "مَنْ كَثُرَ كَلَامُهُ كَثُرَ خَطَؤُهُ",
-    "translation": "Barangsiapa yang banyak bicaranya, maka banyak pula salahnya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 6,
-    "arabic": "أَعْجَزُ النَّاسِ مَنْ عَجَزَ عَنِ اكْتِسَابِ الإِخْوَانِ",
-    "translation": "Orang yang paling lemah adalah orang yang tidak mampu mencari sahabat, dan yang lebih lemah adalah yang menyia-nyiakan sahabat yang dimilikinya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sosial"
-  },
-  {
-    "id": 7,
-    "arabic": "قِيمَةُ كُلِّ امْرِئٍ مَا يُحْسِنُهُ",
-    "translation": "Nilai seseorang terletak pada kebaikan/keahlian yang dikuasainya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 8,
-    "arabic": "كُنْ فِي الفِتْنَةِ كَابْنِ اللَّبُونِ، لَا ظَهْرٌ فَيُرْكَبَ وَلَا ضَرْعٌ فَيُحْلَبَ",
-    "translation": "Jadilah di saat fitnah (kekacauan) seperti anak unta jantan yang belum matang; tidak memiliki punggung kuat untuk ditunggangi dan tidak memiliki susu untuk diperah (jangan mau dimanfaatkan untuk memperkeruh suasana).",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 9,
-    "arabic": "الرَّاضِي بِفِعْلِ قَوْمٍ كَالدَّاخِلِ فِيهِ مَعَهُمْ",
-    "translation": "Orang yang rida terhadap perbuatan jahat suatu kaum adalah seperti orang yang ikut serta melakukannya bersama mereka.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 10,
-    "arabic": "لَا طَاعَةَ لِمَخْلُوقٍ فِي مَعْصِيَةِ الخَالِقِ",
-    "translation": "Tidak ada ketaatan kepada makhluk dalam bermaksiat kepada Sang Pencipta.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 11,
-    "arabic": "أَكْبَرُ العَيْبِ أَنْ تَعِيبَ مَا فِيكَ مِثْلُهُ",
-    "translation": "Aib terbesar adalah kamu sibuk mencela aib orang lain yang sebenarnya ada juga pada dirimu sendiri.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 12,
-    "arabic": "إِذَا تَمَّ العَقْلُ نَقَصَ الكَلَامُ",
-    "translation": "Jika akal seseorang telah sempurna (dewasa), maka bicaranya akan semakin sedikit.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 13,
-    "arabic": "الظَّفَرُ بِالحَزْمِ، وَالحَزْمُ بِإِجَالَةِ الرَّأْيِ",
-    "translation": "Kemenangan diperoleh dengan kewaspadaan, dan kewaspadaan diperoleh dengan mematangkan pikiran.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 14,
-    "arabic": "فَقْدُ الأَحِبَّةِ غُرْبَةٌ",
-    "translation": "Kehilangan orang-orang yang dicintai adalah sebuah keterasingan.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 15,
-    "arabic": "القَنَاعَةُ مَالٌ لَا يَنْفَدُ",
-    "translation": "Qana'ah (merasa cukup dengan pemberian Allah) adalah harta yang tidak akan pernah habis.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 16,
-    "arabic": "المَالُ مَادَّةُ الشَّهَوَاتِ",
-    "translation": "Harta adalah bahan bakar dari segala syahwat.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 17,
-    "arabic": "مَنْ حَذَّرَكَ كَمَنْ بَشَّرَكَ",
-    "translation": "Orang yang memperingatkanmu akan bahaya (memberi nasihat jujur) adalah seperti orang yang memberi kabar gembira kepadamu.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sosial"
-  },
-  {
-    "id": 18,
-    "arabic": "اللِّسَانُ سَبُعٌ، إِنْ خُلِّيَ عَنْهُ عَقَرَ",
-    "translation": "Lidah itu laksana binatang buas. Jika dilepaskan bebas, ia akan memangsa/melukai.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 19,
-    "arabic": "إِذَا حُيِّيتَ بِتَحِيَّةٍ فَحَيِّ بِأَحْسَنَ مِنْهَا",
-    "translation": "Apabila kamu dihormati dengan suatu penghormatan, maka balaslah dengan penghormatan yang lebih baik.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sosial"
-  },
-  {
-    "id": 20,
-    "arabic": "الشَّفِيعُ جَنَاحُ الطَّالِبِ",
-    "translation": "Pemberi syafaat (penolong) adalah sayap bagi orang yang menuntut keperluan.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sosial"
-  },
-  {
-    "id": 21,
-    "arabic": "أَهْلُ الدُّنْيَا كَرَكْبٍ يُسَارُ بِهِمْ وَهُمْ نِيَامٌ",
-    "translation": "Penduduk dunia ini seperti rombongan musafir yang terus berjalan padahal mereka sedang tertidur pulas.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 22,
-    "arabic": "فَقْدُ البَصَرِ أَهْوَنُ مِنْ فَقْدِ البَصِيرَةِ",
-    "translation": "Kehilangan penglihatan mata itu lebih ringan daripada kehilangan pandangan mata hati (basirah).",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 23,
-    "arabic": "مَنْ تَرَكَ قَوْلَ لَا أَدْرِي أُصِيبَتْ مَقَاتِلُهُ",
-    "translation": "Barangsiapa meninggalkan ucapan 'Aku tidak tahu' (sok tahu), maka ia telah berjalan menuju kehancurannya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 24,
-    "arabic": "رَأْيُ الشَّيْخِ أَحَبُّ إِلَيَّ مِنْ جَلَدِ الغُلَامِ",
-    "translation": "Pendapat orang tua yang berpengalaman lebih aku sukai daripada kekuatan pemuda yang berapi-api.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 25,
-    "arabic": "عَجِبْتُ لِمَنْ يَقْنَطُ وَمَعَهُ الاِسْتِغْفَارُ",
-    "translation": "Aku heran dengan orang yang putus asa padahal ia memiliki pintu istighfar (mohon ampunan).",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 26,
-    "arabic": "لَيْسَ اليَتِيمُ مَنْ مَاتَ وَالِدُهُ، بَلِ اليَتِيمُ يَتِيمُ العِلْمِ وَالأَدَبِ",
-    "translation": "Bukanlah yatim itu orang yang orang tuanya meninggal dunia, melainkan anak yatim yang sesungguhnya adalah yang tidak memiliki ilmu dan adab.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 27,
-    "arabic": "أَوْلَى النَّاسِ بِالعَفْوِ أَقْدَرُهُمْ عَلَى العُقُوبَةِ",
-    "translation": "Orang yang paling utama untuk memaafkan adalah orang yang paling mampu membalas kesalahannya namun memilih tidak melakukannya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 28,
-    "arabic": "السَّخَاءُ مَا كَانَ ابْتِدَاءً، فَأَمَّا مَا كَانَ عَنْ مَسْأَلَةٍ فَحَيَاءٌ وَتَذَمُّمٌ",
-    "translation": "Kedermawanan adalah yang diberikan atas inisiatif sendiri, adapun memberi karena diminta adalah karena malu dan takut dicela.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 29,
-    "arabic": "لَا غِنَى كَالعَقْلِ، وَلَا فَقْرَ كَالجَهْلِ",
-    "translation": "Tidak ada kekayaan yang melebihi akal sehat, dan tidak ada kemiskinan yang melebihi kebodohan.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 30,
-    "arabic": "الرَّحِيلُ وَشِيكٌ، وَالصُّحْبَةُ قَلِيلَةٌ",
-    "translation": "Perjalanan menuju akhirat sangatlah dekat, sedangkan bekal yang kita bawa sangatlah sedikit.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 31,
-    "arabic": "مَنْ جَرَى فِي عِنَانِ أَمَلِهِ عَثَرَ بِأَجَلِهِ",
-    "translation": "Barangsiapa yang berlari mengikuti angan-angannya yang tak terbatas, ia akan dikejutkan oleh ajalnya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 32,
-    "arabic": "اقْرِنُوا بِمَعْرِفَةِ اللهِ العَمَلَ الصَّالِحَ",
-    "translation": "Sandingkanlah pengetahuanmu tentang Allah dengan perbuatan amal saleh.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 33,
-    "arabic": "إِذَا أَقْبَلَتِ الدُّنْيَا عَلَى أَحَدٍ أَعَارَتْهُ مَحَاسِنَ غَيْرِهِ، وَإِذَا أَدْبَرَتْ عَنْهُ سَلَبَتْهُ مَحَاسِنَ نَفْسِهِ",
-    "translation": "Apabila dunia sedang mendekati seseorang, ia akan menghiasinya dengan kebaikan orang lain. Namun jika dunia berpaling darinya, ia akan merampas kebaikannya sendiri.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 34,
-    "arabic": "مُعَاشَرَةُ ذَوِي الفَضَائِلِ حَيَاةُ القُلُوبِ",
-    "translation": "Bergaul dengan orang-orang yang memiliki keutamaan akhlak adalah penghidup bagi hati.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sosial"
-  },
-  {
-    "id": 35,
-    "arabic": "عَاتِبْ أَخَاكَ بِالإِحْسَانِ إِلَيْهِ، وَرُدَّ شَرَّهُ بِالأَنْعَامِ عَلَيْهِ",
-    "translation": "Tegurlah saudaramu dengan berbuat baik kepadanya, dan balaslah keburukannya dengan memberi nikmat/kebaikan kepadanya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 36,
-    "arabic": "مَنْ وَضَعَ نَفْسَهُ مَوَاضِعَ التُّهْمَةِ فَلَا يَلُومَنَّ مَنْ أَسَاءَ بِهِ الظَّنَّ",
-    "translation": "Barangsiapa menempatkan dirinya di tempat-tempat yang menimbulkan fitnah/tuduhan, maka janganlah ia mencela orang yang berprasangka buruk kepadanya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 37,
-    "arabic": "مَنْ مَلَكَ نَفْسَهُ عِنْدَ الرَّغْبَةِ وَالرَّهْبَةِ فَقَدِ اسْتَكْمَلَ الفَضِيلَةَ",
-    "translation": "Barangsiapa yang mampu menguasai dirinya saat berkeinginan kuat (loba) dan saat ketakutan, ia telah menyempurnakan keutamaan akhlak.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 38,
-    "arabic": "البُخْلُ عَارٌ، وَالجُبْنُ نَقْصٌ",
-    "translation": "Kekikiran adalah aib, dan kepengecutan adalah kekurangan diri.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 39,
-    "arabic": "لَا تَسْتَحِ مِنْ إِعْطَاءِ القَلِيلِ، فَإِنَّ الحِرْمَانَ أَقَلُّ مِنْهُ",
-    "translation": "Janganlah malu memberi yang sedikit, karena tidak memberi sama sekali itu jauh lebih sedikit nilainya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 40,
-    "arabic": "العَفَافُ زِينَةُ الفَقْرِ، وَالشُّكْرُ زِينَةُ الغِنَى",
-    "translation": "Menjaga kehormatan diri (iffah) adalah hiasan kemiskinan, dan bersyukur adalah hiasan kekayaan.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sabar"
-  },
-  {
-    "id": 41,
-    "arabic": "إِذَا لَمْ يَكُنْ مَا تُرِيدُ، فَلَا تُبَلْ كَيْفَ كَانَ مَا كُنْتَ",
-    "translation": "Jika apa yang engkau inginkan tidak terwujud, maka rida dan terimalah takdir yang ada.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 42,
-    "arabic": "مَنْ كَسَاهُ الحَيَاءُ ثَوْبَهُ لَمْ يَرَ النَّاسُ عَيْبَهُ",
-    "translation": "Barangsiapa yang mengenakan pakaian rasa malu, maka orang-orang tidak akan melihat aibnya.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 43,
-    "arabic": "يَا ابْنَ آدَمَ، لَا تَحْمِلْ هَمَّ يَوْمِكَ الَّذِي لَمْ يَأْتِ عَلَى يَوْمِكَ الَّذِي قَدْ أَتَى",
-    "translation": "Wahai anak Adam, janganlah engkau memikul beban kecemasan hari esok yang belum datang di atas hari ini yang sedang engkau jalani.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 44,
-    "arabic": "الصَّبْرُ صَبْرَانِ: صَبْرٌ عَلَى مَا تَكْرَهُ، وَصَبْرٌ عَمَّا تُحِبُّ",
-    "translation": "Sabar itu ada dua macam: sabar dalam menghadapi apa yang tidak engkau sukai (musibah), dan sabar dalam menahan diri dari apa yang engkau sukai (hawa nafsu).",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Sabar"
-  },
-  {
-    "id": 45,
-    "arabic": "الغِنَى فِي الغُرْبَةِ وَطَنٌ، وَالفَقْرُ فِي الوَطَنِ غُرْبَةٌ",
-    "translation": "Kekayaan (cukup hati) di tanah rantau terasa seperti negeri sendiri, sedangkan kemiskinan di negeri sendiri terasa seperti hidup di tanah rantau.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 46,
-    "arabic": "مَنْ أَصْلَحَ مَا بَيْنَهُ وَبَيْنَ اللهِ أَصْلَحَ اللهُ مَا بَيْنَهُ وَبَيْنَ النَّاسِ",
-    "translation": "Barangsiapa memperbaiki hubungannya dengan Allah, maka Allah akan memperbaiki hubungannya dengan sesama manusia.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 47,
-    "arabic": "مَنْ نَظَرَ فِي عَيْبِ نَفْسِهِ اشْتَغَلَ عَنْ عَيْبِ غَيْرِهِ",
-    "translation": "Barangsiapa melihat aib dirinya sendiri, niscaya ia akan sibuk membenahinya hingga tidak sempat melihat aib orang lain.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 48,
-    "arabic": "العَقْلُ حُسَامٌ قَاطِعٌ، فَاحْمِلْهُ عَلَى هَوَاكَ",
-    "translation": "Akal sehat adalah pedang yang tajam, maka gunakanlah ia untuk memerangi hawa nafsumu.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Ilmu"
-  },
-  {
-    "id": 49,
-    "arabic": "الصَّادِقُ عَلَى شَفَا مَنْجَاةٍ وَكَرَامَةٍ، وَالكَاذِبُ عَلَى شَفَا مَهْوَاةٍ وَهَلَكَةٍ",
-    "translation": "Orang yang jujur berada di ambang keselamatan dan kemuliaan, sedangkan orang yang dusta berada di ambang jurang kehancuran.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Akhlak"
-  },
-  {
-    "id": 50,
-    "arabic": "لَا يُقِيمُ أَمْرَ اللهِ سُبْحَانَهُ إِلَّا مَنْ لَا يُصَانِعُ، وَلَا يُضَارِعُ، وَلَا يَتَّبِعُ المَطَامِعَ",
-    "translation": "Tidak ada yang dapat menegakkan perintah Allah kecuali orang yang tidak berkompromi dengan kebatilan, tidak menyerupai pelaku maksiat, dan tidak mengikuti ketamakan.",
-    "author": "Sayyidina Ali bin Abi Thalib",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 51,
-    "arabic": "مِنْ عَلاَمَةِ اْلاِعْـتِــمَادِ عَلَى العَمَلِ، نُقْصَانُ الرَّجَاءِ عِنْدَ وُجُودِ الزَّلَلِ",
-    "translation": "Di antara tanda bersandarnya seseorang pada amalnya adalah berkurangnya harapan kepada rahmat Allah ketika ia tergelincir melakukan dosa.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 52,
-    "arabic": "إِرَادَتُكَ التَّجْرِيدَ مَعَ إِقَامَةِ اللهِ إِيَّاكَ فِي الأَسْبَابِ مِنَ الشَّهْوَةِ الخَفِيَّةِ",
-    "translation": "Keinginanmu untuk fokus ibadah (tajrid) tanpa mau berusaha mencari rezeki, padahal Allah menempatkanmu pada sebab-sebab mencari nafkah (asbab), merupakan bagian dari syahwat yang tersembunyi.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 53,
-    "arabic": "سَوَابِقُ الهِمَمِ لَا تَخْرِقُ أَسْوَارَ القَدَرِ",
-    "translation": "Kekuatan tekad yang membara tidak akan pernah mampu menembus atau merobohkan benteng takdir.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 54,
-    "arabic": "أَرِحْ نَفْسَكَ مِنَ التَّدْبِيرِ، فَمَا قَامَ بِهِ غَيْرُكَ عَنْكَ لَا تَقُمْ بِهِ لِنَفْسِكَ",
-    "translation": "Istirahatkanlah dirimu dari ikut mengatur (khawatir berlebihan tentang urusan dunia). Apa yang telah diurus oleh selain dirimu (oleh Allah) untukmu, janganlah engkau sibuk mengurusnya untuk dirimu sendiri.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 55,
-    "arabic": "اجْتِهَادُكَ فِيمَا ضُمِنَ لَكَ، وَتَقْصِيرُكَ فِيمَا طُلِبَ مِنْكَ، دَلِيلٌ عَلَى انْطِمَاسِ البَصِيرَةِ مِنْكَ",
-    "translation": "Kesungguhanmu mengejar apa yang sudah dijamin untukmu (rezeki dunia), disertai kelalaianmu menunaikan apa yang dituntut darimu (ibadah), adalah bukti butanya mata hatimu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 56,
-    "arabic": "لَا يَكُنْ تَأَخُّرُ أَمَدِ العَطَاءِ مَعَ الإِلْحَاحِ فِي الدُّعَاءِ مُوجِبًا لِيَأْسِكَ",
-    "translation": "Jangan sampai penundaan masa pemberian Allah kepadamu, padahal engkau telah berdoa dengan sungguh-sungguh, membuatmu putus asa. Dia menjamin pengabulan doa menurut pilihan-Nya, bukan pilihanmu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 57,
-    "arabic": "إِذَا أَطْلَقَ لِسَانَكَ بِالطَّلَبِ، فَاعْلَمْ أَنَّهُ يُرِيدُ أَنْ يُعْطِيَكَ",
-    "translation": "Ketika Allah menggerakkan lidahmu untuk meminta (berdoa), maka ketahuilah bahwa sesungguhnya Dia sedang ingin memberi kepadamu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 58,
-    "arabic": "لَا تَشُكَّنَّ فِي الوَعْدِ وَإِنْ لَمْ يَتَعَيَّنْ وَقْتُهُ، لِئَلَّا يَكُونَ ذَلِكَ قَدْحًا فِي بَصِيرَتِكَ",
-    "translation": "Janganlah kamu meragukan janji Allah sekalipun waktu perwujudannya belum tampak, agar keraguan itu tidak merusak cahaya mata hatimu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 59,
-    "arabic": "إِذَا فَتَحَ لَكَ وِجْهَةً مِنَ التَّعَرُّفِ، فَلَا تُبَالِ مَعَهَا إِنْ قَلَّ عَمَلُكَ",
-    "translation": "Jika Allah membukakan bagimu suatu jalan untuk ma'rifat (mengenal-Nya), maka janganlah engkau peduli meskipun amalmu dirasa masih sedikit. Sebab Dia tidak membukanya melainkan karena Dia ingin memperkenalkan diri-Nya kepadamu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 60,
-    "arabic": "تَنَوُّعَتْ أَجْنَاسُ الأَعْمَالِ لِتَنَوُّعِ وَارِدَاتِ الأَحْوَالِ",
-    "translation": "Bermacam-macamnya jenis amal perbuatan itu disebabkan karena bermacam-macamnya kondisi hati (hal) yang dialami seseorang.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 61,
-    "arabic": "ادْفُنْ وُجُودَكَ فِي أَرْضِ الخُمُولِ، فَمَا نَبَتَ مِمَّا لَمْ يُدْفَنْ لَا يَتِمُّ نَتَاجُهُ",
-    "translation": "Kuburlah eksistensimu di bumi ketidaktenaran. Sebab sesuatu yang tumbuh tanpa ditanam terlebih dahulu, buahnya tidak akan pernah matang/sempurna.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 62,
-    "arabic": "مَا نَفَعَ القَلْبَ شَيْءٌ مِثْلُ عُزْلَةٍ يَدْخُلُ بِهَا مَيْدَانَ فِكْرَةٍ",
-    "translation": "Tidak ada yang lebih bermanfaat bagi kebaikan hati selain mengasingkan diri (uzlah) untuk masuk ke medan bertafakur.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 63,
-    "arabic": "كَيْفَ يُشْرِقُ قَلْبٌ صُوَرُ الأَكْوَانِ مُنْطَبِعَةٌ فِي مِرْآتِهِ؟",
-    "translation": "Bagaimana mungkin hati bisa bersinar terang, sementara bayangan dunia dan seisinya masih melekat pada cermin hatinya?",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 64,
-    "arabic": "الكَوْنُ كُلُّهُ ظُلْمَةٌ، وَإِنَّمَا أَنَارَهُ ظُهُورُ الحَقِّ فِيهِ",
-    "translation": "Alam semesta ini seluruhnya adalah kegelapan, dan sesungguhnya yang meneranginya hanyalah penampakan kebenaran Allah di dalamnya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 65,
-    "arabic": "مَنْ أَرَادَ أَنْ يَظْهَرَ فَقَدْ أَبْدَى عُبُودِيَّتَهُ لِغَيْرِ مَوْلَاهُ",
-    "translation": "Barangsiapa yang berambisi agar dirinya tenar/dilihat orang, sungguh ia telah menampakkan kehambaan dirinya kepada selain Tuhannya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 66,
-    "arabic": "مَا وَجَدَ مَنْ فَقَدَكَ، وَمَا الَّذِي فَقَدَ مَنْ وَجَدَكَ؟",
-    "translation": "Apakah yang didapat oleh orang yang kehilangan Engkau (Allah)? Dan apakah yang kehilangan bagi orang yang telah menemukan-Mu?",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 67,
-    "arabic": "رُبَّمَا أَعْطَاكَ فَمَنَعَكَ، وَرُبَّمَا مَنَعَكَ فَأَعْطَاكَ",
-    "translation": "Bisa jadi Allah memberi sesuatu kepadamu (berupa dunia) namun sebenarnya Dia sedang menahanmu (dari rahmat-Nya). Dan bisa jadi Dia menahanmu (dari keinginanmu) namun sebenarnya Dia sedang memberimu pemberian yang agung.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 68,
-    "arabic": "مَتَى فَتَحَ لَكَ بَابَ الفَهْمِ فِي المَنْعِ، صَارَ المَنْعُ عَيْنَ العَطَاءِ",
-    "translation": "Kapan saja Allah membukakan pintu pemahaman bagimu di balik penolakan-Nya, maka penolakan itu sendiri berubah menjadi hakikat pemberian.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 69,
-    "arabic": "مَعْصِيَةٌ أَوْرَثَتْ ذُلًّا وَافْتِقَارًا خَيْرٌ مِنْ طَاعَةٍ أَوْرَثَتْ عِزًّا وَاسْتِكْبَارًا",
-    "translation": "Kemaksiatan yang membuahkan rasa hina dan butuh kepada Allah lebih baik daripada ketaatan yang membuahkan rasa bangga dan kesombongan.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 70,
-    "arabic": "نِعْمَتَانِ مَا خَرَجَ مَوْجُودٌ عَنْهُمَا: نِعْمَةُ الإِيجَادِ وَنِعْمَةُ الإِمْدَادِ",
-    "translation": "Ada dua nikmat yang tiada satu makhluk pun terlepas darinya: nikmat penciptaan (dihidupkan) dan nikmat pemeliharaan (diberi sarana hidup).",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 71,
-    "arabic": "العَمَلُ صُوَرٌ قَائِمَةٌ، وَأَرْوَاحُهَا وُجُودُ سِرِّ الإِخْلَاصِ فِيهَا",
-    "translation": "Amal perbuatan adalah jasad yang tegak berdiri, sedangkan jiwanya adalah adanya rahasia keikhlasan di dalam amal tersebut.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 72,
-    "arabic": "الرَّجَاءُ مَا قَارَنَهُ عَمَلٌ، وَإِلَّا فَهُوَ أُمْنِيَّةٌ",
-    "translation": "Harapan yang benar (raja') adalah yang disertai dengan amal nyata. Jika tidak disertai amal, maka itu hanyalah angan-angan kosong belaka.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 73,
-    "arabic": "مَنْ رَأَيْتَهُ يُجِيبُ عَنْ كُلِّ مَا سُئِلَ، فَهَذَا دَلِيلٌ عَلَى وُجُودِ جَهْلِهِ",
-    "translation": "Barangsiapa yang engkau lihat selalu menjawab setiap pertanyaan yang ditanyakan kepadanya (sok tahu segalanya), maka itu bukti kebodohan dirinya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ilmu"
-  },
-  {
-    "id": 74,
-    "arabic": "لَا تَصْحَبْ مَنْ لَا يُنْهِضُكَ حَالُهُ، وَلَا يَدُلُّكَ عَلَى اللهِ مَقَالُهُ",
-    "translation": "Janganlah engkau bersahabat dengan orang yang kondisinya tidak membangkitkan semangat ibadahmu, dan perkataannya tidak menuntunmu ke jalan Allah.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sosial"
-  },
-  {
-    "id": 75,
-    "arabic": "رُبَّمَا كُنْتَ مُسِيئًا فَأَرَاكَ الإِحْسَانَ مِنْكَ صُحْبَتُكَ لِمَنْ هُوَ أَسْوَأُ حَالًا مِنْكَ",
-    "translation": "Bisa jadi engkau merasa dirimu baik padahal sebenarnya engkau berbuat buruk; hal itu disebabkan karena persahabatanmu dengan orang yang kondisinya lebih buruk darimu (sehingga engkau merasa unggul).",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sosial"
-  },
-  {
-    "id": 76,
-    "arabic": "لَا تُطَالِبْ رَبَّكَ بِتَأَخُّرِ مَطْلَبِكَ، وَلَكِنْ طَالِبْ نَفْسَكَ بِتَأَخُّرِ أَدَبِكَ",
-    "translation": "Janganlah engkau menuntut Tuhanmu karena terlambatnya apa yang engkau minta, tetapi tuntutlah dirimu sendiri karena terlambatnya adabmu kepada-Nya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Akhlak"
-  },
-  {
-    "id": 77,
-    "arabic": "مَتَى جَعَلَكَ فِي الظَّاهِرِ مُطِيعًا لِأَمْرِهِ، وَفِي البَاطِنِ مُسْتَسْلِمًا لِقَهْرِهِ، فَقَدْ أَعْظَمَ المِنَّةَ عَلَيْكَ",
-    "translation": "Apabila Allah menjadikan lahiriahmu patuh pada perintah-Nya, dan batiniahmu tunduk pasrah menerima ketentuan takdir-Nya, sungguh Dia telah melimpahkan nikmat yang sangat besar kepadamu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 78,
-    "arabic": "مَنْ وَجَدَ ثَمَرَةَ عَمَلِهِ عَاجِلًا، فَهُوَ دَلِيلٌ عَلَى وُجُودِ القَبُولِ آجِلًا",
-    "translation": "Barangsiapa merasakan manisnya beramal saleh dengan segera di dunia, maka itu adalah pertanda diterimanya amal tersebut di akhirat kelak.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 79,
-    "arabic": "إِذَا أَرَدْتَ أَنْ تَعْرِفَ قَدْرَكَ عِنْدَهُ، فَانْظُرْ فِيمَاذَا يُقِيمُكَ",
-    "translation": "Jika engkau ingin mengetahui kedudukanmu di sisi Allah, maka perhatikanlah di dalam kesibukan apa Dia menempatkan dirimu saat ini.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 80,
-    "arabic": "لَا تَسْتَعْظِمَنَّ ذَنْبًا حَجَبَكَ عَنِ اللهِ، فَإِنَّ المَغْفِرَةَ أَعْظَمُ مِنْهُ",
-    "translation": "Janganlah engkau menganggap terlampau besar suatu dosa yang menghalangimu dari Allah, karena ampunan Allah sesungguhnya jauh lebih besar dari dosamu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 81,
-    "arabic": "لَا كَرَمَ أَتَمَّ مِنَ التَّقْوَى، وَلَا شَرَفَ أَعْلَى مِنَ الإِسْلَامِ",
-    "translation": "Tidak ada kemuliaan yang lebih sempurna daripada ketakwaan, dan tidak ada kedudukan kehormatan yang lebih tinggi daripada keislaman.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Akhlak"
-  },
-  {
-    "id": 82,
-    "arabic": "وُصُولُكَ إِلَى اللهِ وُصُولُكَ إِلَى العِلْمِ بِهِ، وَإِلَّا فَجَلَّ رَبُّنَا أَنْ يَتَّصِلَ بِهِ شَيْءٌ",
-    "translation": "Sampaimu kepada Allah adalah dengan mengenal-Nya (ma'rifatullah), sebab mustahil bagi Tuhan kita yang Maha Agung untuk disentuh atau ditempeli oleh sesuatu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ilmu"
-  },
-  {
-    "id": 83,
-    "arabic": "مَا بَسَقَتْ أَغْصَانُ ذُلٍّ إِلَّا عَلَى بَذْرِ طَمَعٍ",
-    "translation": "Tidaklah dahan-dahan kehinaan diri itu tumbuh subur, melainkan di atas benih ketamakan (berharap belas kasih makhluk).",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Akhlak"
-  },
-  {
-    "id": 84,
-    "arabic": "مَا قَادَكَ شَيْءٌ مِثْلُ الوَهْمِ",
-    "translation": "Tidak ada yang dapat menyeret dan memperbudak dirimu seperti halnya khayalan/prasangka kosongmu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 85,
-    "arabic": "أَنْتَ حُرٌّ مِمَّا أَنْتَ عَنْهُ آيِسٌ، وَعَبْدٌ لِمَا أَنْتَ لَهُ طَامِعٌ",
-    "translation": "Kamu merdeka dari apa yang tidak kamu harapkan, dan kamu menjadi budak bagi apa yang kamu tamak kepadanya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Akhlak"
-  },
-  {
-    "id": 86,
-    "arabic": "مَنْ لَمْ يُقْبِلْ عَلَى اللهِ بِمُلَاطَفَاتِ الإِحْسَانِ، قِيدَ إِلَيْهِ بِسَلَاسِلِ الاِمْتِحَانِ",
-    "translation": "Barangsiapa yang tidak mau mendekatkan diri kepada Allah dengan kelembutan nikmat, niscaya ia akan diseret untuk mendekat dengan rantai ujian/musibah.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 87,
-    "arabic": "مَنْ شَكَرَ النِّعَمَ فَقَدْ قَيَّدَهَا بِعِقَالِهَا، وَمَنْ لَمْ يَشْكُرْهَا فَقَدْ تَعَرَّضَ لِزَوَالِهَا",
-    "translation": "Barangsiapa bersyukur atas nikmat, sungguh ia telah mengikat nikmat itu dengan talinya. Dan barangsiapa tidak bersyukur, berarti ia sengaja membiarkan nikmat itu lekas hilang.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 88,
-    "arabic": "خَفْ مِنْ وُجُودِ إِحْسَانِهِ إِلَيْكَ، وَدَوَامِ إِسَاءَتِكَ مَعَهُ، أَنْ يَكُونَ ذَلِكَ اسْتِدْرَاجًا لَكَ",
-    "translation": "Takutlah kamu akan kebaikan Allah yang terus melimpah kepadamu, sementara kamu terus-menerus berbuat maksiat kepada-Nya, jangan-jangan itu adalah istidraj (jebakan kenikmatan perlahan).",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 89,
-    "arabic": "مِنْ جَهْلِ المُرِيدِ أَنْ يُسِيءَ الأَدَبَ، فَتُؤَخَّرَ العُقُوبَةُ عَنْهُ فَيَقُولَ: لَوْ كَانَ هَذَا سُوءَ أَدَبٍ لَقَطَعَ المَدَدَ",
-    "translation": "Termasuk kebodohan seorang murid adalah ketika ia berbuat buruk adab, lalu hukumannya ditunda, kemudian ia berkata: 'Seandainya ini buruk adab, tentu Allah sudah memutuskan bantuan-Nya.' Padahal hilangnya rasa manis beribadah adalah hukuman tak kasat mata.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Akhlak"
-  },
-  {
-    "id": 90,
-    "arabic": "إِذَا أَرَدْتَ أَنْ لَا تُعْزَلَ، فَلَا تَتَوَلَّ وِلَايَةً لَا تَدُومُ لَكَ",
-    "translation": "Jika engkau tidak ingin dipecat dari jabatanmu, maka janganlah memimpin kekuasaan yang tidak abadi bagimu (seperti jabatan duniawi).",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Kehidupan"
-  },
-  {
-    "id": 91,
-    "arabic": "التَّشَوُّفُ إِلَى مَا بَطَنَ فِيكَ مِنَ العُيُوبِ، خَيْرٌ مِنَ التَّشَوُّفِ إِلَى مَا حُجِبَ عَنْكَ مِنَ الغُيُوبِ",
-    "translation": "Keinginanmu untuk menyingkap cela/aib yang tersembunyi di dalam dirimu jauh lebih baik daripada ambisimu menyingkap tabir rahasia gaib yang disembunyikan darimu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Akhlak"
-  },
-  {
-    "id": 92,
-    "arabic": "العِبَارَاتُ قُوتٌ لِعَائِلَةِ المُسْتَمِعِينَ، وَلَيْسَ لَكَ إِلَّا مَا أَنْتَ لَهُ آكِلٌ",
-    "translation": "Kata-kata mutiara hikmah adalah hidangan bagi para pendengarnya, dan engkau tidak akan mendapatkan manfaat darinya melainkan apa yang engkau amalkan.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ilmu"
-  },
-  {
-    "id": 93,
-    "arabic": "رُبَّمَا ظَهَرَتِ الأَنْوَارُ عَلَيْكَ، فَأَلْفَتِ القَلْبَ مَحْشُوًّا بِصُوَرِ الآثَارِ، فَارْتَحَلَتْ مِنْ حَيْثُ نَزَلَتْ",
-    "translation": "Bisa jadi cahaya Ilahi telah datang menerangimu, namun ia mendapati hatimu masih penuh dengan bayangan makhluk, sehingga cahaya itu pergi kembali ke tempat asalnya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 94,
-    "arabic": "أَنْوَارٌ أُذِنَ لَهَا فِي الوُصُولِ، وَأَنْوَارٌ أُذِنَ لَهَا فِي الدُّخُولِ",
-    "translation": "Ada cahaya Ilahi yang hanya diizinkan sampai di permukaan hati, dan ada cahaya yang diizinkan merasuk masuk ke relung hati terdalam.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Ikhlas"
-  },
-  {
-    "id": 95,
-    "arabic": "رُبَّمَا وَرَدَتِ الظُّلَمُ عَلَيْكَ، لِيُعَرِّفَكَ قَدْرَ مَا مَنَّ بِهِ عَلَيْكَ",
-    "translation": "Kadang-kadang kegelapan (kesedihan/kesulitan) mendatangi dirimu agar engkau menyadari betapa besarnya nilai nikmat cahaya yang telah Dia limpahkan kepadamu.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 96,
-    "arabic": "مَنْ لَمْ يَعْرِفْ قَدْرَ النِّعَمِ بِوُجُودِهَا، عَرَفَهَا بِوُجُودِ زَوَالِهَا",
-    "translation": "Barangsiapa yang tidak mengetahui nilai suatu nikmat ketika nikmat itu ada di tangannya, niscaya ia akan mengetahuinya ketika nikmat itu telah lenyap darinya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 97,
-    "arabic": "لَا تُدْهِشْكَ وَارِدَاتُ النِّعَمِ عَنْ قِيَامِكَ بِشُكْرِهَا، فَإِنَّ ذَلِكَ مِمَّا يَنْقُصُ وُجُودَهَا",
-    "translation": "Jangan sampai kedatangan nikmat-nikmat yang melimpah membuatmu terlena hingga lupa bersyukur, karena kelalaian itu akan mengurangi kelanggengan nikmat tersebut.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Sabar"
-  },
-  {
-    "id": 98,
-    "arabic": "شُعَاعُ البَصِيرَةِ يُشْهِدُكَ قُرْبَهُ مِنْكَ، وَعَيْنُ البَصِيرَةِ يُشْهِدُكَ عَدَمَكَ لِوُجُودِهِ",
-    "translation": "Pancaran mata hati (syu'aul basirah) membuatmu menyaksikan kedekatan Allah kepadamu, sedangkan hakikat mata hati (ainul basirah) membuatmu menyaksikan ketiadaan dirimu karena keesaan wujud-Nya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 99,
-    "arabic": "مَا بَحَثْتَ عَنْ مَطْلَبٍ، فَمَا طَلَبْتَ إِلَّا رَبَّكَ، وَلَا طَلَبْتَ غَيْرَهُ",
-    "translation": "Tidaklah engkau mencari suatu keperluan/keinginan, melainkan pada hakikatnya engkau sedang mencari Tuhanmu (karena hanya Dia yang dapat mengabulkannya), dan engkau tidak meminta kepada selain-Nya.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Tawakkal"
-  },
-  {
-    "id": 100,
-    "arabic": "مَنْ أَثْبَتَ لِنَفْسِهِ تَوَاضُعًا، فَهُوَ المُتَكَبِّرُ حَقًّا",
-    "translation": "Barangsiapa yang mengklaim atau merasa dirinya telah bersikap rendah hati (tawadhu'), maka sesungguhnya dialah orang yang benar-benar sombong.",
-    "author": "Syaikh Ibnu Atha'illah (Al-Hikam)",
-    "category": "Akhlak"
-  }
-];
-
-
-// --- APP INITIAL STATE & LOCAL STORAGE ---
-// --- SAFE STORAGE HELPER FOR LOCAL / FILE:// ACCESS ---
-const safeStorage = {
-  getItem(key) {
-    try {
-      return localStorage.getItem(key);
-    } catch (e) {
-      console.warn("Storage read blocked or unavailable:", e);
-      return null;
-    }
-  },
-  setItem(key, value) {
-    try {
-      localStorage.setItem(key, value);
-    } catch (e) {
-      console.warn("Storage write blocked or unavailable:", e);
-    }
-  }
-};
-
-let customMaqolah = JSON.parse(safeStorage.getItem('customMaqolah')) || [];
-let favorites = JSON.parse(safeStorage.getItem('favorites')) || [];
-
-// Active filter states
-let searchQuery = "";
-let selectedAuthor = "all";
-let selectedCategory = "all";
-let currentTab = "all"; // 'all' or 'favorites'
-
-// Get combined data
-function getCombinedQuotes() {
-  return [...maqolahData, ...customMaqolah];
-}
-
-// --- DOM ELEMENTS ---
-const maqolahGrid = document.getElementById('maqolahGrid');
-const searchInput = document.getElementById('searchInput');
-const btnClearSearch = document.getElementById('btnClearSearch');
-const authorFilters = document.getElementById('authorFilters');
-const categoryFilters = document.getElementById('categoryFilters');
-const tabAll = document.getElementById('tabAll');
-const tabFavorites = document.getElementById('tabFavorites');
-const totalCountEl = document.getElementById('totalCount');
-const favCountEl = document.getElementById('favCount');
-const gridTitle = document.getElementById('gridTitle');
-const gridSubtitle = document.getElementById('gridSubtitle');
-const noResults = document.getElementById('noResults');
-const btnResetFilters = document.getElementById('btnResetFilters');
-const themeToggle = document.getElementById('themeToggle');
-const themeToggleIcon = document.getElementById('themeToggleIcon');
-const bubbleBg = document.getElementById('bubbleBg');
-const toast = document.getElementById('toast');
-
-// Form elements
-const tambahForm = document.getElementById('tambahForm');
-const inputAuthor = document.getElementById('inputAuthor');
-const customAuthorGroup = document.getElementById('customAuthorGroup');
-const inputCustomAuthor = document.getElementById('inputCustomAuthor');
-const inputCategory = document.getElementById('inputCategory');
-const inputArabic = document.getElementById('inputArabic');
-const inputTranslation = document.getElementById('inputTranslation');
-const btnResetForm = document.getElementById('btnResetForm');
-
-// Modal elements
-const kocokModal = document.getElementById('kocokModal');
-const btnKocok = document.getElementById('btnKocok');
-const btnModalClose = document.getElementById('btnModalClose');
-const envelopeAnimation = document.getElementById('envelopeAnimation');
-const modalQuoteContainer = document.getElementById('modalQuoteContainer');
-const modalAuthorBadge = document.getElementById('modalAuthorBadge');
-const modalArabic = document.getElementById('modalArabic');
-const modalTranslation = document.getElementById('modalTranslation');
-const modalAuthorName = document.getElementById('modalAuthorName');
-const modalCategoryBadge = document.getElementById('modalCategoryBadge');
-const btnModalCopy = document.getElementById('btnModalCopy');
-const btnModalShareWA = document.getElementById('btnModalShareWA');
-const btnKocokLagi = document.getElementById('btnKocokLagi');
-
-// Active random quote object for modal actions
-let activeModalQuote = null;
-
-// --- INITIALIZE & THEME CONFIG ---
-function initApp() {
-  // Theme check
-  const savedTheme = safeStorage.getItem('theme') || 'light';
-  document.documentElement.setAttribute('data-theme', savedTheme);
-  themeToggleIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
-  
-  // Custom Author input visibility
-  toggleCustomAuthorField();
-  
-  // Create animated floating bubbles
-  createBubbles(10);
-  
-  // Render application
-  renderApp();
-  
-  // Event Listeners Setup
-  setupEventListeners();
-}
-
-// Create floating bubbles for background visual interest
-function createBubbles(count) {
-  for (let i = 0; i < count; i++) {
-    const bubble = document.createElement('div');
-    bubble.classList.add('bubble');
-    
-    // Random sizes and positions
-    const size = Math.random() * 80 + 20;
-    bubble.style.width = `${size}px`;
-    bubble.style.height = `${size}px`;
-    bubble.style.left = `${Math.random() * 100}vw`;
-    
-    // Random animation delays & durations
-    bubble.style.animationDuration = `${Math.random() * 15 + 10}s`;
-    bubble.style.animationDelay = `${Math.random() * 8}s`;
-    
-    bubbleBg.appendChild(bubble);
-  }
-}
-
-// Toggle visibility of Custom Author input field in the creation form
-function toggleCustomAuthorField() {
-  if (inputAuthor.value === 'custom') {
-    customAuthorGroup.style.display = 'block';
-    inputCustomAuthor.setAttribute('required', 'true');
-  } else {
-    customAuthorGroup.style.display = 'none';
-    inputCustomAuthor.removeAttribute('required');
-  }
-}
-
-// Show interactive toast feedback
-function showToast(message) {
-  toast.textContent = message;
-  toast.classList.add('show');
-  setTimeout(() => {
-    toast.classList.remove('show');
-  }, 2500);
-}
-
-// --- CORE RENDER FUNCTION ---
-function renderApp() {
-  const allQuotes = getCombinedQuotes();
-  
-  // Update badges
-  totalCountEl.textContent = allQuotes.length;
-  favCountEl.textContent = favorites.length;
-  
-  // Filter quotes based on search, category, author, and favorites tab
-  let filtered = allQuotes.filter(item => {
-    // 1. Tab check (Favorites)
-    if (currentTab === 'favorites' && !favorites.includes(item.id.toString())) {
-      return false;
-    }
-    
-    // 2. Author check
-    if (selectedAuthor !== 'all') {
-      if (selectedAuthor === 'custom') {
-        // Custom quotes are either not Ali/Hikam or defined by user
-        if (item.author === "Sayyidina Ali bin Abi Thalib" || item.author.includes("Ibnu Atha'illah")) {
-          return false;
-        }
-      } else {
-        if (item.author !== selectedAuthor) {
-          return false;
-        }
-      }
-    }
-    
-    // 3. Category check
-    if (selectedCategory !== 'all' && item.category !== selectedCategory) {
-      return false;
-    }
-    
-    // 4. Search query check
-    if (searchQuery.trim() !== "") {
-      const query = searchQuery.toLowerCase();
-      const matchArabic = item.arabic ? item.arabic.toLowerCase().includes(query) : false;
-      const matchTrans = item.translation.toLowerCase().includes(query);
-      const matchAuthor = item.author.toLowerCase().includes(query);
-      const matchCat = item.category.toLowerCase().includes(query);
-      
-      return matchArabic || matchTrans || matchAuthor || matchCat;
-    }
-    
-    return true;
-  });
-  
-  // Update Grid Title Headers
-  let title = "Menampilkan Semua Maqolah";
-  if (currentTab === 'favorites') title = "Maqolah Hikmah Favoritmu ❤️";
-  else if (selectedAuthor === 'Sayyidina Ali bin Abi Thalib') title = "Nasihat Sayyidina Ali bin Abi Thalib";
-  else if (selectedAuthor === 'Syaikh Ibnu Atha'illah (Al-Hikam)') title = "Mutiara Al-Hikam Ibnu Atha'illah";
-  else if (selectedAuthor === 'custom') title = "Maqolah Kreasimu & Tokoh Lain ✨";
-  
-  gridTitle.innerHTML = title;
-  gridSubtitle.textContent = `Menemukan ${filtered.length} dari ${allQuotes.length} hikmah`;
-  
-  // Clear grid
-  maqolahGrid.innerHTML = "";
-  
-  if (filtered.length === 0) {
-    noResults.style.display = 'block';
-  } else {
-    noResults.style.display = 'none';
-    
-    filtered.forEach(quote => {
-      const card = createQuoteCard(quote);
-      maqolahGrid.appendChild(card);
-    });
-  }
-}
-
-// Generate single card component
-function createQuoteCard(quote) {
-  const isFav = favorites.includes(quote.id.toString());
-  const isUserMade = quote.id.toString().length > 10; // Simple check since custom IDs use Date.now()
-  
-  const card = document.createElement('div');
-  card.className = 'maqolah-card';
-  card.setAttribute('data-id', quote.id);
-  
-  // Category with emoji
-  const catEmojis = {
-    "Ilmu": "🧠 Ilmu",
-    "Akhlak": "🌸 Akhlak",
-    "Sabar": "⏳ Sabar & Syukur",
-    "Tawakkal": "🤲 Tawakkal",
-    "Kehidupan": "🧭 Kehidupan",
-    "Ikhlas": "💎 Ikhlas",
-    "Sosial": "👥 Sosial"
-  };
-  const categoryLabel = catEmojis[quote.category] || `🏷️ ${quote.category}`;
-  
-  // Tokoh badges
-  let authorClass = 'user-made';
-  let authorShort = quote.author;
-  if (quote.author === "Sayyidina Ali bin Abi Thalib") {
-    authorClass = 'ali';
-    authorShort = "Sayyidina Ali";
-  } else if (quote.author.includes("Ibnu Atha'illah")) {
-    authorClass = 'hikam';
-    authorShort = "Al-Hikam";
-  }
-  
-  // HTML build
-  card.innerHTML = `
-    <div>
-      <div class="card-badges">
-        <span class="badge-tokoh ${authorClass}">${authorShort}</span>
-        <span class="badge-cat">${categoryLabel}</span>
-      </div>
-      
-      ${quote.arabic ? `<div class="card-arabic rtl">${quote.arabic}</div>` : ''}
-      <div class="card-translation">"${quote.translation}"</div>
-    </div>
-    
-    <div class="card-footer">
-      <div class="action-btns">
-        <button class="action-btn btn-copy" title="Salin Hikmah ke Papan Klip">
-          <i class="fa-solid fa-copy"></i>
-        </button>
-        <button class="action-btn btn-whatsapp" title="Bagikan ke WhatsApp">
-          <i class="fa-brands fa-whatsapp"></i>
-        </button>
-        ${isUserMade ? `
-          <button class="action-btn btn-delete" style="color:#d9381e; border-color:#fadbd8; background:#fdf2f0" title="Hapus Hikmah Kustom">
-            <i class="fa-solid fa-trash-can"></i>
-          </button>
-        ` : ''}
-      </div>
-      
-      <button class="btn-fav ${isFav ? 'active' : ''}" title="${isFav ? 'Hapus dari Favorit' : 'Tambah ke Favorit'}">
-        <i class="${isFav ? 'fa-solid' : 'fa-regular'} fa-heart"></i>
-      </button>
-    </div>
-  `;
-  
-  // Event Attachments inside Card
-  const favBtn = card.querySelector('.btn-fav');
-  favBtn.addEventListener('click', () => toggleFavorite(quote.id));
-  
-  const copyBtn = card.querySelector('.btn-copy');
-  copyBtn.addEventListener('click', () => copyToClipboard(quote));
-  
-  const waBtn = card.querySelector('.btn-whatsapp');
-  waBtn.addEventListener('click', () => shareToWhatsApp(quote));
-  
-  if (isUserMade) {
-    const deleteBtn = card.querySelector('.btn-delete');
-    deleteBtn.addEventListener('click', () => deleteCustomQuote(quote.id));
-  }
-  
-  return card;
-}
-
-// --- UTILITY LOGICS: FAVORITE, COPY, SHARE, DELETE ---
-
-function toggleFavorite(id) {
-  const idStr = id.toString();
-  if (favorites.includes(idStr)) {
-    favorites = favorites.filter(favId => favId !== idStr);
-    showToast("Dihapus dari Favorit 💔");
-  } else {
-    favorites.push(idStr);
-    showToast("Ditambahkan ke Favorit ❤️");
-  }
-  safeStorage.setItem('favorites', JSON.stringify(favorites));
-  renderApp();
-}
-
-function deleteCustomQuote(id) {
-  if (confirm("Apakah kamu yakin ingin menghapus hikmah kustom ini?")) {
-    customMaqolah = customMaqolah.filter(quote => quote.id !== id);
-    safeStorage.setItem('customMaqolah', JSON.stringify(customMaqolah));
-    
-    // Also remove from favorites if it was there
-    favorites = favorites.filter(favId => favId !== id.toString());
-    safeStorage.setItem('favorites', JSON.stringify(favorites));
-    
-    showToast("Hikmah berhasil dihapus 🗑️");
-    renderApp();
-  }
-}
-
-// Formatting string to make it readable and elegant when shared
-function formatQuoteText(quote) {
-  let shareText = `✨ *MAQOLAH HIKMAH HARI INI* ✨\n\n`;
-  
-  if (quote.arabic) {
-    shareText += `"${quote.arabic}"\n\n`;
-  }
-  
-  shareText += `*Arti:* "${quote.translation}"\n\n`;
-  shareText += `*Pemaqolah:* _${quote.author}_\n`;
-  shareText += `*Kategori:* ${quote.category}\n\n`;
-  shareText += `_________________________\n`;
-  shareText += `_Bagikan kehangatan hikmah ini agar menjadi amal jariyah!_ 🌟`;
-  
-  return shareText;
-}
-
-function copyToClipboard(quote) {
-  const text = formatQuoteText(quote);
-  
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(text)
-      .then(() => showToast("Hikmah berhasil disalin ke clipboard! 📋"))
-      .catch(() => fallbackCopyToClipboard(text));
-  } else {
-    fallbackCopyToClipboard(text);
-  }
-}
-
-function fallbackCopyToClipboard(text) {
-  const textArea = document.createElement("textarea");
-  textArea.value = text;
-  textArea.style.top = "0";
-  textArea.style.left = "0";
-  textArea.style.position = "fixed";
-  document.body.appendChild(textArea);
-  textArea.focus();
-  textArea.select();
-  try {
-    document.execCommand('copy');
-    showToast("Hikmah berhasil disalin! 📋");
-  } catch (err) {
-    showToast("Gagal menyalin teks 😢");
-  }
-  document.body.removeChild(textArea);
-}
-
-function shareToWhatsApp(quote) {
-  const text = encodeURIComponent(formatQuoteText(quote));
-  const waUrl = `https://api.whatsapp.com/send?text=${text}`;
-  window.open(waUrl, '_blank');
-}
-
-// --- EVENT LISTENERS REGISTRATION ---
-function setupEventListeners() {
-  
-  // Theme Toggle
-  themeToggle.addEventListener('click', () => {
-    const currentTheme = document.documentElement.getAttribute('data-theme');
-    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-    
-    document.documentElement.setAttribute('data-theme', newTheme);
-    safeStorage.setItem('theme', newTheme);
-    themeToggleIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
-    showToast(`Mode ${newTheme === 'dark' ? 'Malam 🌙' : 'Siang ☀️'} diaktifkan`);
-  });
-  
-  // Search inputs
-  searchInput.addEventListener('input', (e) => {
-    searchQuery = e.target.value;
-    if (searchQuery.trim() !== "") {
-      btnClearSearch.style.display = 'block';
-    } else {
-      btnClearSearch.style.display = 'none';
-    }
-    renderApp();
-  });
-  
-  btnClearSearch.addEventListener('click', () => {
-    searchInput.value = "";
-    searchQuery = "";
-    btnClearSearch.style.display = 'none';
-    renderApp();
-    searchInput.focus();
-  });
-  
-  // Reset filter button
-  btnResetFilters.addEventListener('click', resetFilters);
-
-  // Author Filters
-  authorFilters.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      authorFilters.querySelector('.active').classList.remove('active');
-      e.target.classList.add('active');
-      selectedAuthor = e.target.getAttribute('data-author');
-      renderApp();
-    });
-  });
-
-  // Category Filters
-  categoryFilters.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      categoryFilters.querySelector('.active').classList.remove('active');
-      e.target.classList.add('active');
-      selectedCategory = e.target.getAttribute('data-category');
-      renderApp();
-    });
-  });
-  
-  // Tab click toggles
-  tabAll.addEventListener('click', () => {
-    tabFavorites.classList.remove('active');
-    tabAll.classList.add('active');
-    currentTab = 'all';
-    renderApp();
-  });
-  
-  tabFavorites.addEventListener('click', () => {
-    tabAll.classList.remove('active');
-    tabFavorites.classList.add('active');
-    currentTab = 'favorites';
-    renderApp();
-  });
-
-  // Form Custom Author dynamic showing
-  inputAuthor.addEventListener('change', toggleCustomAuthorField);
-
-  // Reset Form
-  btnResetForm.addEventListener('click', () => {
-    tambahForm.reset();
-    toggleCustomAuthorField();
-  });
-
-  // Form Submit Handler
-  tambahForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    
-    // Validate custom author
-    let finalAuthor = inputAuthor.value;
-    if (inputAuthor.value === 'custom') {
-      const val = inputCustomAuthor.value.trim();
-      if (!val) {
-        alert("Mohon masukkan nama tokoh kustom Anda!");
-        return;
-      }
-      finalAuthor = val;
-    }
-    
-    const newQuote = {
-      id: Date.now(), // Generate numerical ID based on timestamp
-      arabic: inputArabic.value.trim() || null,
-      translation: inputTranslation.value.trim(),
-      author: finalAuthor,
-      category: inputCategory.value
-    };
-    
-    // Save to list
-    customMaqolah.unshift(newQuote);
-    safeStorage.setItem('customMaqolah', JSON.stringify(customMaqolah));
-    
-    // Feedback
-    showToast("Hikmah kreasimu berhasil ditambahkan! 🌟");
-    
-    // Reset Form
-    tambahForm.reset();
-    toggleCustomAuthorField();
-    
-    // Render and Scroll to cards grid
-    renderApp();
-    document.querySelector('.cards-grid-container').scrollIntoView({ behavior: 'smooth' });
-  });
-
-  // --- MODAL KOCOK HIKMAH ACTIONS ---
-  btnKocok.addEventListener('click', openKocokModal);
-  btnModalClose.addEventListener('click', closeKocokModal);
-  btnKocokLagi.addEventListener('click', runRandomizerAnimation);
-  
-  // Modal overlay dismiss
-  kocokModal.addEventListener('click', (e) => {
-    if (e.target === kocokModal) {
-      closeKocokModal();
-    }
-  });
-
-  btnModalCopy.addEventListener('click', () => {
-    if (activeModalQuote) copyToClipboard(activeModalQuote);
-  });
-  
-  btnModalShareWA.addEventListener('click', () => {
-    if (activeModalQuote) shareToWhatsApp(activeModalQuote);
-  });
-}
-
-function resetFilters() {
-  searchInput.value = "";
-  searchQuery = "";
-  btnClearSearch.style.display = 'none';
-  
-  authorFilters.querySelector('.active').classList.remove('active');
-  authorFilters.querySelector('[data-author="all"]').classList.add('active');
-  selectedAuthor = "all";
-  
-  categoryFilters.querySelector('.active').classList.remove('active');
-  categoryFilters.querySelector('[data-category="all"]').classList.add('active');
-  selectedCategory = "all";
-  
-  tabFavorites.classList.remove('active');
-  tabAll.classList.add('active');
-  currentTab = 'all';
-  
-  renderApp();
-}
-
-// --- MODAL ACTION CONTROLLERS ---
-function openKocokModal() {
-  kocokModal.classList.add('open');
-  runRandomizerAnimation();
-}
-
-function closeKocokModal() {
-  kocokModal.classList.remove('open');
-}
-
-function runRandomizerAnimation() {
-  // Show animated envelope, hide content
-  envelopeAnimation.style.display = 'flex';
-  modalQuoteContainer.style.display = 'none';
-  activeModalQuote = null;
-  
-  setTimeout(() => {
-    // Select quote
-    const allQuotes = getCombinedQuotes();
-    if (allQuotes.length === 0) {
-      alert("Maaf, database sedang kosong!");
-      closeKocokModal();
-      return;
-    }
-    
-    // Pick from currently filtered quotes if they exist, else pick from everything
-    const activeGridQuotes = getFilteredQuotesList();
-    const sourceQuotes = activeGridQuotes.length > 0 ? activeGridQuotes : allQuotes;
-    
-    const randomIndex = Math.floor(Math.random() * sourceQuotes.length);
-    const selectedQuote = sourceQuotes[randomIndex];
-    activeModalQuote = selectedQuote;
-    
-    // Fill content
-    let authorShort = selectedQuote.author;
-    if (selectedQuote.author === "Sayyidina Ali bin Abi Thalib") authorShort = "Sayyidina Ali";
-    else if (selectedQuote.author.includes("Ibnu Atha'illah")) authorShort = "Al-Hikam";
-    
-    modalAuthorBadge.textContent = authorShort;
-    
-    if (selectedQuote.arabic) {
-      modalArabic.textContent = selectedQuote.arabic;
-      modalArabic.style.display = 'block';
-    } else {
-      modalArabic.style.display = 'none';
-    }
-    
-    modalTranslation.textContent = `"${selectedQuote.translation}"`;
-    modalAuthorName.textContent = selectedQuote.author;
-    
-    // Category label
-    const catEmojis = {
-      "Ilmu": "🧠 Ilmu",
-      "Akhlak": "🌸 Akhlak",
-      "Sabar": "⏳ Sabar & Syukur",
-      "Tawakkal": "🤲 Tawakkal",
-      "Kehidupan": "🧭 Kehidupan",
-      "Ikhlas": "💎 Ikhlas",
-      "Sosial": "👥 Sosial"
-    };
-    modalCategoryBadge.textContent = catEmojis[selectedQuote.category] || selectedQuote.category;
-    
-    // Transition views
-    envelopeAnimation.style.display = 'none';
-    modalQuoteContainer.style.display = 'block';
-    
-  }, 1300); // 1.3 seconds delay for opening letter feel
-}
-
-// Return currently filtered quotes helper
-function getFilteredQuotesList() {
-  const allQuotes = getCombinedQuotes();
-  return allQuotes.filter(item => {
-    if (currentTab === 'favorites' && !favorites.includes(item.id.toString())) return false;
-    if (selectedAuthor !== 'all') {
-      if (selectedAuthor === 'custom') {
-        if (item.author === "Sayyidina Ali bin Abi Thalib" || item.author.includes("Ibnu Atha'illah")) return false;
-      } else {
-        if (item.author !== selectedAuthor) return false;
-      }
-    }
-    if (selectedCategory !== 'all' && item.category !== selectedCategory) return false;
-    if (searchQuery.trim() !== "") {
-      const query = searchQuery.toLowerCase();
-      const matchArabic = item.arabic ? item.arabic.toLowerCase().includes(query) : false;
-      const matchTrans = item.translation.toLowerCase().includes(query);
-      const matchAuthor = item.author.toLowerCase().includes(query);
-      const matchCat = item.category.toLowerCase().includes(query);
-      return matchArabic || matchTrans || matchAuthor || matchCat;
-    }
-    return true;
-  });
-}
-
-// Run on page load
-window.addEventListener('DOMContentLoaded', initApp);
-
-  </script>
+  <!-- Script tags -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
